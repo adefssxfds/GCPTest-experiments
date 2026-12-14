@@ -1,8 +1,8 @@
-# 脚本说明
+# Scripts Guide
 
-- `rebuild_tables.py`：从 `workbooks/` 中的五份原始 Excel 和 `raw_artifacts/GCPTest/` 的测试结果文本重新生成 `data/task_metrics.csv` 与 `data/gcptest_pytest_summary.csv`。
-- `audit_statistics.py`：从 `data/task_metrics.csv` 重新核算 Wilcoxon 符号秩检验、Holm 校正以及 Pratt 零值敏感性分析，向终端输出结果。
-- `generate_figures.py`：从 `workbooks/summary.xlsx` 重新绘制论文覆盖率对比图与流程示意图，输出到 `generated_figures/`（不覆盖 `figures/` 中的归档图件）；中文字体显示取决于本机环境。
-- `audit_panel_alignment.py`：绘图脚本调用的版面与对齐检查辅助模块。
+- `rebuild_tables.py`: Regenerates `data/task_metrics.csv` and `data/gcptest_pytest_summary.csv` from the five method workbooks in `workbooks/` and the `pytest` output logs in `raw_artifacts/GCPTest/`.
+- `audit_statistics.py`: Recomputes two-sided paired Wilcoxon signed-rank statistics, Holm-adjusted p-values, and Pratt zero-handling sensitivity checks from `data/task_metrics.csv`, printing results to stdout.
+- `generate_figures.py`: Reads `workbooks/summary.xlsx` and renders the coverage bar chart and workflow diagram to `generated_figures/` (without modifying `figures/`). Note that `generate_figures.py` renders Chinese labels and requires a CJK-capable font (e.g., Microsoft YaHei) on the host system.
+- `audit_panel_alignment.py`: Layout and panel-alignment verification helper imported by `generate_figures.py`.
 
-`data/statistical_comparisons.csv` 与 `data/task_scale_summary.csv` 为归档统计表；统计检验复算请运行 `audit_statistics.py`。
+`data/statistical_comparisons.csv` and `data/task_scale_summary.csv` are archived summary tables; run `audit_statistics.py` to independently verify the statistical tests.

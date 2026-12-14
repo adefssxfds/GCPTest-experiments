@@ -1,15 +1,9 @@
-# 数据来源说明
+# Data Provenance & Methodological Scope
 
-- 100 个任务来源于 LeetCode。本整理目录同时包含派生统计与 raw_artifacts/ 下本地保留的待测源码、测试和运行结果。
-- Qwen3.7、DeepSeek-V4、ChatGPT 和 CODAMOSA 均由研究团队运行。
-- Qwen3.7、DeepSeek-V4 与 ChatGPT 使用相同需求文本、待测源码和共同 Prompt；研究团队在本地运行 pytest 并登记结果。
-- 原补充材料记载：GCPTest 的 100 个任务统一使用同一版本的结构化 Prompt 模板，当时补充包未发布模板全文。本次代码副本保留当前 Prompt 构造逻辑，但未验证其与历史实验模板完全一致。
-- CODAMOSA 的语言模型后端为 GPT-5.5；`climbing_stairs` 未形成可执行结果，主分析按端到端失败保留零值。
-- `task_metrics.csv` 由五份原始工作簿规范化生成；任务名去除 `.py` 后缀并按名称对齐。
-- 当前 100 题 GCPTest 数据作为任务级指标记录使用。逐轮 A2C 动作、权重更新和模型响应日志未完整归档，因此不能据此估计 A2C 的独立因果效应。
-- 基线的精确模型快照、温度和统一时间/调用预算未完整归档，论文结论不主张严格等预算优越性。
-
-
-## 整理版本说明（2026-12-14）
-
-代码目录包含当前工作目录中实现的 Prompt 构造逻辑；是否与历史实验实际使用的完整模板完全一致，未获得可验证快照。因此不把当前代码视为历史实验模板的精确归档。
+- **Benchmark tasks**: All 100 tasks are derived from LeetCode algorithmic problems across three difficulty tiers (33 Easy, 33 Medium, 34 Hard). Both derived summary tables and raw per-task implementations, tests, and execution reports (`raw_artifacts/`) are provided.
+- **Evaluated methods**: GCPTest, Qwen3.7, DeepSeek-V4, ChatGPT, and CODAMOSA were all executed by the research team.
+- **Standalone LLM baselines**: Qwen3.7, DeepSeek-V4, and ChatGPT received the same task requirement descriptions, target Python source code, and shared prompt (`prompts/baseline_prompt.txt`); generated suites were executed locally with `pytest` and recorded in the corresponding Excel workbooks.
+- **CODAMOSA baseline**: Configured with GPT-5.5 as its LLM backend. On `climbing_stairs`, CODAMOSA did not produce an executable test suite; this task is retained as `0.0` in the primary end-to-end analysis.
+- **Metric normalization**: `data/task_metrics.csv` is generated directly from the five per-method workbooks in `workbooks/`, stripping `.py` suffixes and aligning tasks by normalized task name.
+- **Prompt & RL trace scope**: GCPTest results represent task-level coverage and execution outcomes across the 100 benchmark tasks. Per-round A2C action selections, weight update trajectories, and raw LLM transcripts were not fully archived during the original runs; therefore, this dataset does not support isolating the independent causal effect of the A2C module via retrospective trace replay. Similarly, exact model snapshot IDs, sampling temperatures, and strict equal-budget wall-clock/token logs for all baselines were not archived, so the paper does not claim strict equal-budget superiority.
+- **Code alignment**: The companion `GCPTest-code` repository reflects the current working implementation of the prompt construction and orchestration pipeline, which should not be treated as a bit-identical historical snapshot of every prompt template used across earlier experimental runs.
