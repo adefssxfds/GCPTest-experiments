@@ -1,0 +1,39 @@
+Name                                       Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------------
+merge_k_sorted_lists.py                       84      1     36      2    98%   33, 49->48
+--------------------------------------------------------------------------------------
+TOTAL                                         84      1     36      2    98%
+
+
+
+Function Coverage Report:
+========================================
+Function: ListNode.__init__ (lines 4-6) - Covered
+Function: merge_k_lists (lines 9-41) - Covered
+Function: merge_two_lists (lines 13-27) - Covered
+Function: merge_helper (lines 29-39) - Covered
+Function: merge_k_lists_heap (lines 44-62) - Covered
+Function: merge_k_lists_iterative (lines 65-93) - Covered
+Function: merge_two (lines 69-83) - Covered
+Function: merge_k_lists_brute_force (lines 96-113) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_5e80ee60/test_merge_k_sorted_lists.py::test_ListNode PASSED      [ 14%]
+session_5e80ee60/test_merge_k_sorted_lists.py::test_merge_k_lists PASSED [ 28%]
+session_5e80ee60/test_merge_k_sorted_lists.py::test_merge_k_lists_heap PASSED [ 42%]
+session_5e80ee60/test_merge_k_sorted_lists.py::test_merge_k_lists_iterative PASSED [ 57%]
+session_5e80ee60/test_merge_k_sorted_lists.py::test_merge_k_lists_brute_force PASSED [ 71%]
+session_5e80ee60/test_merge_k_sorted_lists.py::test_empty_list PASSED    [ 85%]
+session_5e80ee60/test_merge_k_sorted_lists.py::test_single_list PASSED   [100%]
+
+============================== 7 passed in 0.03s ===============================

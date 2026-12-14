@@ -1,0 +1,13 @@
+Coverage report: 34%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:01 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\insert_interval.py	 	35%	17	11	0	 	0%	8	0	 	24%
+test_hard\test_insert_interval.py	 	100%	4	0	0	 	100%	0	0	 	100%
+Total	 	48%	21	11	0	 	0%	8	0	 	34%
+coverage.py v7.16.1, created at 2026-09-18 18:01 +0800
+

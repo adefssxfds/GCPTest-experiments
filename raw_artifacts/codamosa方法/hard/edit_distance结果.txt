@@ -1,0 +1,13 @@
+Coverage report: 81%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:00 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\edit_distance.py	 	79%	14	3	0	 	70%	10	1	 	75%
+test_hard\test_edit_distance.py	 	100%	8	0	0	 	100%	0	0	 	100%
+Total	 	86%	22	3	0	 	70%	10	1	 	81%
+coverage.py v7.16.1, created at 2026-09-18 18:00 +0800
+

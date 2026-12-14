@@ -1,0 +1,5 @@
+﻿metric,mean,median,q1,q3,min,max,sum
+physical_sloc,29.67,23.5,17.0,39.0,7,88,2967
+executable_statements,27.74,22.5,16.0,37.25,7,84,2774
+function_definitions,2.8,2.0,1.0,4.0,1,15,280
+branch_opportunities,13.96,12.0,8.0,20.0,2,36,1396

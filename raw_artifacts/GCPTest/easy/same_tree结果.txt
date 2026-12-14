@@ -1,0 +1,24 @@
+Name           Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------
+same_tree.py      26      1     14      1    95%   13
+----------------------------------------------------------
+TOTAL             26      1     14      1    95%
+Function Coverage Report:
+========================================
+Function: TreeNode.__init__ (lines 5-8) - Covered
+Function: is_same_tree (lines 11-27) - Covered
+Function: is_same_tree_recursive (lines 30-39) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_a6751897
+plugins: cov-7.0.0
+collecting ... collected 3 items
+
+test_same_tree.py::test_is_same_tree PASSED                              [ 33%]
+test_same_tree.py::test_is_same_tree_recursive PASSED                    [ 66%]
+test_same_tree.py::test_tree_node PASSED                                 [100%]
+
+============================== 3 passed in 0.05s ==============================

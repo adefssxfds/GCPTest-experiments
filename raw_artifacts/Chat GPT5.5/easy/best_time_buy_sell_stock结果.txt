@@ -1,0 +1,11 @@
+Coverage report: 98%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-10 17:25 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_best_time_buy_sell_stock.py	 	99%	118	1	0	 	93%	28	2	 	98%
+Total	 	99%	118	1	0	 	93%	28	2	 	98%
+coverage.py v7.15.0, created at 2026-07-10 17:25 +0800

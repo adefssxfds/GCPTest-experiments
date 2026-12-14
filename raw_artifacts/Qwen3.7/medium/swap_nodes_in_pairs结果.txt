@@ -1,0 +1,11 @@
+Coverage report: 98%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.1, created at 2026-07-17 17:16 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_swap_nodes_in_pairs.py	 	100%	110	0	0	 	91%	22	2	 	98%
+Total	 	100%	110	0	0	 	91%	22	2	 	98%
+coverage.py v7.15.1, created at 2026-07-17 17:16 +0800

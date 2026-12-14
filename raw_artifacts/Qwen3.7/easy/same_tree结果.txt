@@ -1,0 +1,11 @@
+Coverage report: 99%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.1, created at 2026-07-15 16:47 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_same_tree.py	 	100%	110	0	0	 	97%	30	1	 	99%
+Total	 	100%	110	0	0	 	97%	30	1	 	99%
+coverage.py v7.15.1, created at 2026-07-15 16:47 +0800

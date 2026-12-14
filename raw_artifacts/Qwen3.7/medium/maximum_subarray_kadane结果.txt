@@ -1,0 +1,11 @@
+Coverage report: 92%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.1, created at 2026-07-16 16:27 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_maximum_subarray_kadane.py	 	93%	117	8	0	 	81%	16	3	 	92%
+Total	 	93%	117	8	0	 	81%	16	3	 	92%
+coverage.py v7.15.1, created at 2026-07-16 16:27 +0800

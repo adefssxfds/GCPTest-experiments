@@ -1,0 +1,51 @@
+Name                                    Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------
+palindrome_number.py                       58      2     28      2    95%   49, 72
+-----------------------------------------------------------------------------------
+TOTAL                                      58      2     28      2    95%
+
+
+
+Function Coverage Report:
+========================================
+Function: is_palindrome (lines 1-9) - Covered
+Function: is_palindrome_string_conversion (lines 12-14) - Covered
+Function: is_palindrome_full_reversal (lines 17-27) - Covered
+Function: is_palindrome_recursive (lines 30-53) - Covered
+Function: get_digit_count (lines 34-41) - Covered
+Function: helper (lines 43-51) - Covered
+Function: is_palindrome_list_approach (lines 56-76) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 20 items
+
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_positive PASSED [  5%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_negative PASSED [ 10%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_zero PASSED [ 15%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_single_digit PASSED [ 20%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_even_digits PASSED [ 25%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_odd_digits PASSED [ 30%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_not_palindrome PASSED [ 35%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_ends_with_zero PASSED [ 40%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_string_conversion_positive PASSED [ 45%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_string_conversion_negative PASSED [ 50%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_string_conversion_zero PASSED [ 55%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_full_reversal_positive PASSED [ 60%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_full_reversal_negative PASSED [ 65%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_full_reversal_zero PASSED [ 70%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_recursive_positive PASSED [ 75%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_recursive_negative PASSED [ 80%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_recursive_zero PASSED [ 85%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_list_approach_positive PASSED [ 90%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_list_approach_negative PASSED [ 95%]
+session_5840b97b/test_palindrome_number.py::test_is_palindrome_list_approach_zero PASSED [100%]
+
+============================== 20 passed in 0.05s ==============================

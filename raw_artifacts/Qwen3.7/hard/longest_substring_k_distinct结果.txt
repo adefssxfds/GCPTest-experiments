@@ -1,0 +1,12 @@
+Coverage report: 99%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.2, created at 2026-07-16 15:59 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_longest_substring_k_distinct.py	 	100%	59	0	0	 	92%	12	1	 	99%
+Total	 	100%	59	0	0	 	92%	12	1	 	99%
+coverage.py v7.15.2, created at 2026-07-16 15:59 +0800
+

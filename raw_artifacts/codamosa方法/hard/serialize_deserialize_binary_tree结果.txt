@@ -1,0 +1,12 @@
+Coverage report: 24%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:22 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\serialize_deserialize_binary_tree.py	 	19%	27	22	0	 	0%	4	0	 	16%
+test_hard\test_serialize_deserialize_binary_tree.py	 	100%	3	0	0	 	100%	0	0	 	100%
+Total	 	27%	30	22	0	 	0%	4	0	 	24%
+coverage.py v7.16.1, created at 2026-09-18 18:22 +0800

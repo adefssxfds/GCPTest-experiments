@@ -1,0 +1,40 @@
+Name                  Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------
+minimum_path_sum.py      15      0     10      0   100%
+-----------------------------------------------------------------
+TOTAL                    15      0     10      0   100%
+Function Coverage Report:
+========================================
+Function: Solution.minPathSum (lines 2-24) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_6adc5ca4
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+test_minimum_path_sum.py::test_minPathSum_example1 PASSED                [ 14%]
+test_minimum_path_sum.py::test_minPathSum_example2 PASSED                [ 28%]
+test_minimum_path_sum.py::test_minPathSum_empty_grid PASSED              [ 42%]
+test_minimum_path_sum.py::test_minPathSum_single_row PASSED              [ 57%]
+test_minimum_path_sum.py::test_minPathSum_single_column PASSED           [ 71%]
+test_minimum_path_sum.py::test_minPathSum_all_zeros PASSED               [ 85%]
+test_minimum_path_sum.py::test_minPathSum_all_ones FAILED                [100%]
+
+================================== FAILURES ===================================
+__________________________ test_minPathSum_all_ones ___________________________
+
+    def test_minPathSum_all_ones():
+        grid = [[1,1,1],[1,1,1],[1,1,1]]
+        solution = Solution()
+>       assert solution.minPathSum(grid) == 9
+E       assert 5 == 9
+E        +  where 5 = minPathSum([[1, 1, 1], [1, 1, 1], [1, 1, 1]])
+E        +    where minPathSum = <minimum_path_sum.Solution object at 0x0000022C89AFAC90>.minPathSum
+
+test_minimum_path_sum.py:37: AssertionError
+=========================== short test summary info ===========================
+FAILED test_minimum_path_sum.py::test_minPathSum_all_ones - assert 5 == 9
+========================= 1 failed, 6 passed in 0.09s =========================

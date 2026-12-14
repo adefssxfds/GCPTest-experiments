@@ -1,0 +1,30 @@
+Name                          Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------
+two_sum.py                       16      0     10      0   100%
+-------------------------------------------------------------------------
+TOTAL                            16      0     10      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: two_sum (lines 4-11) - Covered
+Function: two_sum_brute_force (lines 14-20) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 4 items
+
+session_02f6a32a/test_two_sum.py::test_two_sum PASSED                    [ 25%]
+session_02f6a32a/test_two_sum.py::test_two_sum_brute_force PASSED        [ 50%]
+session_02f6a32a/test_two_sum.py::test_two_sum_invalid_input PASSED      [ 75%]
+session_02f6a32a/test_two_sum.py::test_two_sum_brute_force_invalid_input PASSED [100%]
+
+============================== 4 passed in 0.02s ===============================

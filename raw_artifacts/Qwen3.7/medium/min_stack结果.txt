@@ -1,0 +1,11 @@
+Coverage report: 93%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.1, created at 2026-07-17 16:36 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_min_stack.py	 	96%	157	6	0	 	79%	38	8	 	93%
+Total	 	96%	157	6	0	 	79%	38	8	 	93%
+coverage.py v7.15.1, created at 2026-07-17 16:36 +0800

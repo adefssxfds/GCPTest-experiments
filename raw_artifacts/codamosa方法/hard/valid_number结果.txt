@@ -1,0 +1,12 @@
+Coverage report: 83%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:24 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\valid_number.py	 	88%	8	1	0	 	0%	2	2	 	70%
+test_hard\test_valid_number.py	 	100%	8	0	0	 	100%	0	0	 	100%
+Total	 	94%	16	1	0	 	0%	2	2	 	83%
+coverage.py v7.16.1, created at 2026-09-18 18:24 +0800

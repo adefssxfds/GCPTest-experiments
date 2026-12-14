@@ -1,0 +1,11 @@
+Coverage report: 93%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-14 17:19 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_binary_tree_maximum_path_sum.py	 	96%	71	3	0	 	83%	18	3	 	93%
+Total	 	96%	71	3	0	 	83%	18	3	 	93%
+coverage.py v7.15.0, created at 2026-07-14 17:19 +0800

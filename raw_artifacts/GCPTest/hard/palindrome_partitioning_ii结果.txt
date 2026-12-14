@@ -1,0 +1,32 @@
+Name                                             Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------------------
+palindrome_partitioning_ii.py                       22      0     18      0   100%
+--------------------------------------------------------------------------------------------
+TOTAL                                               22      0     18      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.minCut (lines 4-33) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_2c0ab90a/test_palindrome_partitioning_ii.py::test_minCut_empty_string PASSED [ 14%]
+session_2c0ab90a/test_palindrome_partitioning_ii.py::test_minCut_single_character PASSED [ 28%]
+session_2c0ab90a/test_palindrome_partitioning_ii.py::test_minCut_two_character_palindrome PASSED [ 42%]
+session_2c0ab90a/test_palindrome_partitioning_ii.py::test_minCut_two_character_non_palindrome PASSED [ 57%]
+session_2c0ab90a/test_palindrome_partitioning_ii.py::test_minCut_multiple_character_palindrome PASSED [ 71%]
+session_2c0ab90a/test_palindrome_partitioning_ii.py::test_minCut_multiple_character_non_palindrome PASSED [ 85%]
+session_2c0ab90a/test_palindrome_partitioning_ii.py::test_minCut_multiple_character_mixed_palindrome PASSED [100%]
+
+============================== 7 passed in 0.01s ===============================

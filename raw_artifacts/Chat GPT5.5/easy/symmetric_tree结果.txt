@@ -1,0 +1,11 @@
+Coverage report: 85%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-11 16:04 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_symmetric_tree.py	 	84%	76	12	0	 	88%	34	2	 	85%
+Total	 	84%	76	12	0	 	88%	34	2	 	85%
+coverage.py v7.15.0, created at 2026-07-11 16:04 +0800

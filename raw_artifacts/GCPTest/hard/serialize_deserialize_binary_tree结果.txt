@@ -1,0 +1,39 @@
+Name                                                    Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------------------------
+serialize_deserialize_binary_tree.py                       27      0      4      0   100%
+---------------------------------------------------------------------------------------------------
+TOTAL                                                      27      0      4      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: TreeNode.__init__ (lines 2-5) - Covered
+Function: Codec.serialize (lines 9-20) - Covered
+Function: Codec.preorder (lines 10-16) - Covered
+Function: Codec.deserialize (lines 23-36) - Covered
+Function: Codec.buildTree (lines 25-33) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 10 items
+
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_serialize_correct_tree PASSED [ 10%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_serialize_empty_tree PASSED [ 20%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_serialize_single_node_tree PASSED [ 30%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_deserialize_correct_tree PASSED [ 40%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_deserialize_empty_tree PASSED [ 50%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_deserialize_single_node_tree PASSED [ 60%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_TreeNode PASSED [ 70%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_Codec PASSED [ 80%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_serialize_deserialize_roundtrip PASSED [ 90%]
+session_f333b14f/test_serialize_deserialize_binary_tree.py::test_edge_cases PASSED [100%]
+
+============================== 10 passed in 0.03s ==============================

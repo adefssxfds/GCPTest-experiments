@@ -1,0 +1,41 @@
+Name                                    Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------
+remove_duplicates_from_sorted_list.py      37      0     16      0   100%
+-----------------------------------------------------------------------------------
+TOTAL                                      37      0     16      0   100%
+Function Coverage Report:
+========================================
+Function: ListNode.__init__ (lines 3-5) - Covered
+Function: delete_duplicates (lines 8-19) - Covered
+Function: delete_duplicates_recursive (lines 22-29) - Covered
+Function: list_to_array (lines 32-38) - Covered
+Function: array_to_list (lines 41-51) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_a6751897
+plugins: cov-7.0.0
+collecting ... collected 5 items
+
+test_remove_duplicates_from_sorted_list.py::test_delete_duplicates PASSED [ 20%]
+test_remove_duplicates_from_sorted_list.py::test_delete_duplicates_recursive PASSED [ 40%]
+test_remove_duplicates_from_sorted_list.py::test_list_to_array PASSED    [ 60%]
+test_remove_duplicates_from_sorted_list.py::test_array_to_list FAILED    [ 80%]
+test_remove_duplicates_from_sorted_list.py::test_ListNode PASSED         [100%]
+
+================================== FAILURES ===================================
+_____________________________ test_array_to_list ______________________________
+
+    def test_array_to_list():
+        # Test case 1
+        arr = [1, 2, 3]
+        result = array_to_list(arr)
+        expected = array_to_list([1, 2, 3])
+>       assert list_to_array(result) == expected
+E       assert [1, 2, 3] == <remove_duplicates_from_sorted_list.ListNode object at 0x0000021D40EFDA30>
+E        +  where [1, 2, 3] = list_to_array(<remove_duplicates_from_sorted_list.ListNode object at 0x0000021D40EFDB20>)
+
+test_remove_duplicates_from_sorted_list.py:66: AssertionError
+=========================== short test summary info ===========================

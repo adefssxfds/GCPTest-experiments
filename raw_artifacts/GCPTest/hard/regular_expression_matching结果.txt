@@ -1,0 +1,47 @@
+Name                                              Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------------------
+regular_expression_matching.py                       17      0     14      0   100%
+---------------------------------------------------------------------------------------------
+TOTAL                                                17      0     14      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.isMatch (lines 2-24) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+session_1c71411e/test_regular_expression_matching.py::test_isMatch_empty_string PASSED [ 16%]
+session_1c71411e/test_regular_expression_matching.py::test_isMatch_match_only_dot PASSED [ 33%]
+session_1c71411e/test_regular_expression_matching.py::test_isMatch_match_with_star FAILED [ 50%]
+session_1c71411e/test_regular_expression_matching.py::test_isMatch_match_with_dot_and_star PASSED [ 66%]
+session_1c71411e/test_regular_expression_matching.py::test_isMatch_match_with_dot_and_star_not_match PASSED [ 83%]
+session_1c71411e/test_regular_expression_matching.py::test_isMatch_match_with_dot_and_star_and_match PASSED [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_isMatch_match_with_star _________________________
+
+    def test_isMatch_match_with_star():
+        '''Test if the pattern contains only star'''
+        s = "a"
+        p = "*"
+        solution = Solution()
+>       assert solution.isMatch(s, p) == True
+E       AssertionError: assert False == True
+E        +  where False = isMatch('a', '*')
+E        +    where isMatch = <regular_expression_matching.Solution object at 0xffffb8ca2b60>.isMatch
+
+session_1c71411e/test_regular_expression_matching.py:23: AssertionError
+=========================== short test summary info ============================
+FAILED session_1c71411e/test_regular_expression_matching.py::test_isMatch_match_with_star
+========================= 1 failed, 5 passed in 0.02s ==========================

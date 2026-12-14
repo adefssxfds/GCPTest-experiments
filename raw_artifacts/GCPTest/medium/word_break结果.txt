@@ -1,0 +1,35 @@
+Name            Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------
+word_break.py      39      1     22      1    97%   6
+-----------------------------------------------------------
+TOTAL              39      1     22      1    97%
+Function Coverage Report:
+========================================
+Function: word_break (lines 3-22) - Covered
+Function: word_break_optimized (lines 25-36) - Covered
+Function: word_break_memoization (lines 39-58) - Covered
+Function: can_break (lines 43-56) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_adc13a0d
+plugins: cov-7.0.0
+collecting ... collected 13 items
+
+test_word_break.py::test_word_break_example_1 PASSED                     [  7%]
+test_word_break.py::test_word_break_example_2 PASSED                     [ 15%]
+test_word_break.py::test_word_break_example_3 PASSED                     [ 23%]
+test_word_break.py::test_word_break_optimized_example_1 PASSED           [ 30%]
+test_word_break.py::test_word_break_optimized_example_2 PASSED           [ 38%]
+test_word_break.py::test_word_break_optimized_example_3 PASSED           [ 46%]
+test_word_break.py::test_word_break_memoization_example_1 PASSED         [ 53%]
+test_word_break.py::test_word_break_memoization_example_2 PASSED         [ 61%]
+test_word_break.py::test_word_break_memoization_example_3 PASSED         [ 69%]
+test_word_break.py::test_can_break_example_1 PASSED                      [ 76%]
+test_word_break.py::test_can_break_example_2 PASSED                      [ 84%]
+test_word_break.py::test_can_break_example_3 PASSED                      [ 92%]
+test_word_break.py::test_basic PASSED                                    [100%]
+
+============================= 13 passed in 0.06s ==============================

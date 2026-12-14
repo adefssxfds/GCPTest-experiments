@@ -1,0 +1,1014 @@
+{
+  "summary": {
+    "total_files": 100,
+    "successful": 100,
+    "failed": 0,
+    "average_score": 72.94,
+    "total_errors": 9,
+    "total_warnings": 74,
+    "total_conventions": 1120,
+    "total_refactors": 2
+  },
+  "results": [
+    {
+      "file": "./easy/test_add_binary.py",
+      "score": 82,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 9,
+      "refactors": 0,
+      "total_issues": 9
+    },
+    {
+      "file": "./easy/test_best_time_buy_sell_stock.py",
+      "score": 64,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 13,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./easy/test_binary_tree_inorder_traversal.py",
+      "score": 2,
+      "grade": "E",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 44,
+      "refactors": 0,
+      "total_issues": 46
+    },
+    {
+      "file": "./easy/test_climbing_stairs.py",
+      "score": 75,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 3,
+      "conventions": 5,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./easy/test_convert_sorted_array_to_bst.py",
+      "score": 29,
+      "grade": "E",
+      "errors": 0,
+      "warnings": 11,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 19
+    },
+    {
+      "file": "./easy/test_count_and_say.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./easy/test_first_bad_version.py",
+      "score": 64,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 13,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./easy/test_invert_binary_tree.py",
+      "score": 43,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 3,
+      "conventions": 21,
+      "refactors": 0,
+      "total_issues": 24
+    },
+    {
+      "file": "./easy/test_length_of_last_word.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./easy/test_linked_list_cycle.py",
+      "score": 64,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 13,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./easy/test_longest_common_prefix.py",
+      "score": 98,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 1,
+      "refactors": 0,
+      "total_issues": 1
+    },
+    {
+      "file": "./easy/test_maximum_depth_binary_tree.py",
+      "score": 58,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 16,
+      "refactors": 0,
+      "total_issues": 18
+    },
+    {
+      "file": "./easy/test_maximum_subarray.py",
+      "score": 42,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 29,
+      "refactors": 0,
+      "total_issues": 29
+    },
+    {
+      "file": "./easy/test_merge_two_sorted_lists.py",
+      "score": 78,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 6,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./easy/test_minimum_depth_binary_tree.py",
+      "score": 78,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 6,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./easy/test_missing_number.py",
+      "score": 60,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 20,
+      "refactors": 0,
+      "total_issues": 20
+    },
+    {
+      "file": "./easy/test_move_zeroes.py",
+      "score": 74,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 10
+    },
+    {
+      "file": "./easy/test_palindrome_number.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./easy/test_pascals_triangle.py",
+      "score": 78,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 11,
+      "refactors": 0,
+      "total_issues": 11
+    },
+    {
+      "file": "./easy/test_plus_one.py",
+      "score": 90,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 5,
+      "refactors": 0,
+      "total_issues": 5
+    },
+    {
+      "file": "./easy/test_remove_duplicates_from_sorted_list (2).py",
+      "score": 80,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 10,
+      "refactors": 0,
+      "total_issues": 10
+    },
+    {
+      "file": "./easy/test_remove_duplicates_sorted_array.py",
+      "score": 46,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 27,
+      "refactors": 0,
+      "total_issues": 27
+    },
+    {
+      "file": "./easy/test_remove_element.py",
+      "score": 94,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 3,
+      "refactors": 0,
+      "total_issues": 3
+    },
+    {
+      "file": "./easy/test_reverse_linked_list.py",
+      "score": 82,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 9,
+      "refactors": 0,
+      "total_issues": 9
+    },
+    {
+      "file": "./easy/test_roman_to_integer.py",
+      "score": 76,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 7,
+      "refactors": 0,
+      "total_issues": 9
+    },
+    {
+      "file": "./easy/test_same_tree.py",
+      "score": 64,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 13,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./easy/test_search_insert_position.py",
+      "score": 82,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 9,
+      "refactors": 0,
+      "total_issues": 9
+    },
+    {
+      "file": "./easy/test_single_number (1).py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 3,
+      "refactors": 0,
+      "total_issues": 5
+    },
+    {
+      "file": "./easy/test_sqrtx.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./easy/test_symmetric_tree.py",
+      "score": 6,
+      "grade": "E",
+      "errors": 4,
+      "warnings": 0,
+      "conventions": 27,
+      "refactors": 0,
+      "total_issues": 31
+    },
+    {
+      "file": "./easy/test_two_sum.py",
+      "score": 88,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 6,
+      "refactors": 0,
+      "total_issues": 6
+    },
+    {
+      "file": "./easy/test_valid_palindrome.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./easy/test_valid_parentheses.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./hard/test_binary_tree_maximum_path_sum.py",
+      "score": 66,
+      "grade": "C",
+      "errors": 3,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 5
+    },
+    {
+      "file": "./hard/test_count_smaller_numbers_after_self.py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./hard/test_distinct_subsequences.py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./hard/test_edit_distance.py",
+      "score": 76,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 12,
+      "refactors": 0,
+      "total_issues": 12
+    },
+    {
+      "file": "./hard/test_find_median_data_stream.py",
+      "score": 38,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 26,
+      "refactors": 0,
+      "total_issues": 28
+    },
+    {
+      "file": "./hard/test_first_missing_positive.py",
+      "score": 86,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 7,
+      "refactors": 0,
+      "total_issues": 7
+    },
+    {
+      "file": "./hard/test_insert_interval.py",
+      "score": 59,
+      "grade": "C",
+      "errors": 1,
+      "warnings": 1,
+      "conventions": 13,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./hard/test_interleaving_string.py",
+      "score": 72,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 14
+    },
+    {
+      "file": "./hard/test_interleaving_string_copy.py",
+      "score": 62,
+      "grade": "C",
+      "errors": 1,
+      "warnings": 0,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./hard/test_jump_game_ii.py",
+      "score": 63,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 3,
+      "conventions": 11,
+      "refactors": 0,
+      "total_issues": 14
+    },
+    {
+      "file": "./hard/test_longest_consecutive_sequence.py",
+      "score": 80,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 10,
+      "refactors": 0,
+      "total_issues": 10
+    },
+    {
+      "file": "./hard/test_longest_increasing_path_matrix.py",
+      "score": 74,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 13,
+      "refactors": 0,
+      "total_issues": 13
+    },
+    {
+      "file": "./hard/test_longest_substring_k_distinct.py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./hard/test_longest_valid_parentheses.py",
+      "score": 71,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 12,
+      "refactors": 0,
+      "total_issues": 13
+    },
+    {
+      "file": "./hard/test_lru_cache.py",
+      "score": 76,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 12,
+      "refactors": 0,
+      "total_issues": 12
+    },
+    {
+      "file": "./hard/test_maximal_rectangle.py",
+      "score": 71,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 12,
+      "refactors": 0,
+      "total_issues": 13
+    },
+    {
+      "file": "./hard/test_merge_k_sorted_lists.py",
+      "score": 54,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 23,
+      "refactors": 0,
+      "total_issues": 23
+    },
+    {
+      "file": "./hard/test_palindrome_partitioning_ii.py",
+      "score": 82,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 9,
+      "refactors": 0,
+      "total_issues": 9
+    },
+    {
+      "file": "./hard/test_permutation_sequence.py",
+      "score": 65,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 15,
+      "refactors": 0,
+      "total_issues": 16
+    },
+    {
+      "file": "./hard/test_recover_binary_search_tree.py",
+      "score": 47,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 4,
+      "conventions": 15,
+      "refactors": 1,
+      "total_issues": 20
+    },
+    {
+      "file": "./hard/test_regular_expression_matching.py",
+      "score": 72,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 14
+    },
+    {
+      "file": "./hard/test_remove_invalid_parentheses.py",
+      "score": 67,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./hard/test_reverse_nodes_in_k_group.py",
+      "score": 76,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 12,
+      "refactors": 0,
+      "total_issues": 12
+    },
+    {
+      "file": "./hard/test_scramble_string.py",
+      "score": 70,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 15,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./hard/test_serialize_deserialize_binary_tree.py",
+      "score": 72,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 14
+    },
+    {
+      "file": "./hard/test_skyline_problem.py",
+      "score": 80,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 5,
+      "refactors": 0,
+      "total_issues": 7
+    },
+    {
+      "file": "./hard/test_sliding_window_maximum.py",
+      "score": 72,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 14
+    },
+    {
+      "file": "./hard/test_substring_with_concatenation.py",
+      "score": 68,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 16,
+      "refactors": 0,
+      "total_issues": 16
+    },
+    {
+      "file": "./hard/test_trapping_rain_water.py",
+      "score": 80,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 10,
+      "refactors": 0,
+      "total_issues": 10
+    },
+    {
+      "file": "./hard/test_valid_number.py",
+      "score": 66,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 17,
+      "refactors": 0,
+      "total_issues": 17
+    },
+    {
+      "file": "./hard/test_wildcard_matching.py",
+      "score": 68,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 16,
+      "refactors": 0,
+      "total_issues": 16
+    },
+    {
+      "file": "./hard/test_word_break_ii.py",
+      "score": 52,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 24,
+      "refactors": 0,
+      "total_issues": 24
+    },
+    {
+      "file": "./hard/test_word_ladder.py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./hard/test_word_search_ii.py",
+      "score": 67,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./medium/test_add_two_numbers.py",
+      "score": 70,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 10,
+      "refactors": 0,
+      "total_issues": 12
+    },
+    {
+      "file": "./medium/test_combination_sum.py",
+      "score": 70,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 15,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./medium/test_combination_sum_ii.py",
+      "score": 67,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./medium/test_container_with_most_water.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./medium/test_decode_ways.py",
+      "score": 79,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 9
+    },
+    {
+      "file": "./medium/test_find_first_and_last_position.py",
+      "score": 80,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 10,
+      "refactors": 0,
+      "total_issues": 10
+    },
+    {
+      "file": "./medium/test_four_sum.py",
+      "score": 71,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 12,
+      "refactors": 0,
+      "total_issues": 13
+    },
+    {
+      "file": "./medium/test_generate_parentheses.py",
+      "score": 86,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 7,
+      "refactors": 0,
+      "total_issues": 7
+    },
+    {
+      "file": "./medium/test_group_anagrams.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./medium/test_letter_combinations_phone_number.py",
+      "score": 94,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 3,
+      "refactors": 0,
+      "total_issues": 3
+    },
+    {
+      "file": "./medium/test_longest_palindromic_substring.py",
+      "score": 66,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 4,
+      "conventions": 7,
+      "refactors": 0,
+      "total_issues": 11
+    },
+    {
+      "file": "./medium/test_longest_substring_without_repeating.py",
+      "score": 70,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 15,
+      "refactors": 0,
+      "total_issues": 15
+    },
+    {
+      "file": "./medium/test_maximum_subarray_kadane.py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./medium/test_merge_intervals.py",
+      "score": 86,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 4
+    },
+    {
+      "file": "./medium/test_min_stack.py",
+      "score": 48,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 26,
+      "refactors": 0,
+      "total_issues": 26
+    },
+    {
+      "file": "./medium/test_minimum_path_sum.py",
+      "score": 68,
+      "grade": "C",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 16,
+      "refactors": 0,
+      "total_issues": 16
+    },
+    {
+      "file": "./medium/test_next_permutation.py",
+      "score": 75,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 10,
+      "refactors": 0,
+      "total_issues": 11
+    },
+    {
+      "file": "./medium/test_permutations.py",
+      "score": 92,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 4,
+      "refactors": 0,
+      "total_issues": 4
+    },
+    {
+      "file": "./medium/test_remove_nth_node_from_end.py",
+      "score": 44,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 24,
+      "refactors": 1,
+      "total_issues": 26
+    },
+    {
+      "file": "./medium/test_reverse_linked_list_ii.py",
+      "score": 88,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 6,
+      "refactors": 0,
+      "total_issues": 6
+    },
+    {
+      "file": "./medium/test_rotate_image.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./medium/test_search_in_rotated_sorted_array.py",
+      "score": 91,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 1,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 3
+    },
+    {
+      "file": "./medium/test_sort_colors.py",
+      "score": 80,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 10,
+      "refactors": 0,
+      "total_issues": 10
+    },
+    {
+      "file": "./medium/test_spiral_matrix.py",
+      "score": 86,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 7,
+      "refactors": 0,
+      "total_issues": 7
+    },
+    {
+      "file": "./medium/test_subsets.py",
+      "score": 96,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 2,
+      "refactors": 0,
+      "total_issues": 2
+    },
+    {
+      "file": "./medium/test_swap_nodes_in_pairs.py",
+      "score": 88,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 6,
+      "refactors": 0,
+      "total_issues": 6
+    },
+    {
+      "file": "./medium/test_three_sum.py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./medium/test_three_sum_closest.py",
+      "score": 48,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 26,
+      "refactors": 0,
+      "total_issues": 26
+    },
+    {
+      "file": "./medium/test_unique_paths.py",
+      "score": 84,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 8,
+      "refactors": 0,
+      "total_issues": 8
+    },
+    {
+      "file": "./medium/test_unique_paths_ii.py",
+      "score": 76,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 12,
+      "refactors": 0,
+      "total_issues": 12
+    },
+    {
+      "file": "./medium/test_word_break.py",
+      "score": 38,
+      "grade": "D",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 26,
+      "refactors": 0,
+      "total_issues": 28
+    },
+    {
+      "file": "./medium/test_word_search.py",
+      "score": 72,
+      "grade": "B",
+      "errors": 0,
+      "warnings": 0,
+      "conventions": 14,
+      "refactors": 0,
+      "total_issues": 14
+    },
+    {
+      "file": "./medium/test_zigzag_conversion.py",
+      "score": 80,
+      "grade": "A",
+      "errors": 0,
+      "warnings": 2,
+      "conventions": 5,
+      "refactors": 0,
+      "total_issues": 7
+    }
+  ]
+}

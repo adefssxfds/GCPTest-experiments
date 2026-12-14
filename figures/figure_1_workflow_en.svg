@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="119mm" viewBox="0 0 493.2 337.3">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#263445"/></marker></defs>
+<rect width="493.2" height="337.3" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="7.2" fill="#182430" text-anchor="middle">
+<g id="c:analysis"><rect x="9" y="8" width="475" height="65" rx="4" fill="none" stroke="#a2abb5"/>
+<text x="24" y="22" text-anchor="start" font-size="8" font-weight="bold">1  Analyze code structure</text>
+<g id="n:input"><rect x="24" y="30" width="115" height="32" rx="3" fill="white" stroke="#6f7b88"/><text x="81.5" y="43">Python source code</text><text x="81.5" y="55">Optional requirements</text></g>
+<g id="n:analyzer"><rect x="182" y="30" width="133" height="32" rx="3" fill="#edf1f5" stroke="#6f7b88"/><text x="248.5" y="43">Code analysis agent</text><text x="248.5" y="55">Functions, branches, boundaries</text></g>
+<g id="n:context"><rect x="353" y="30" width="114" height="32" rx="3" fill="white" stroke="#6f7b88"/><text x="410" y="43">Structured context</text><text x="410" y="55">Reused in each round</text></g>
+<path d="M139 46H180" fill="none" stroke="#263445" marker-end="url(#arrow)"/><path d="M315 46H351" fill="none" stroke="#263445" marker-end="url(#arrow)"/>
+</g>
+<g id="c:loop"><rect x="9" y="87" width="475" height="178" rx="4" fill="none" stroke="#a2abb5"/>
+<text x="24" y="103" text-anchor="start" font-size="8" font-weight="bold">2  Generate tests and use execution feedback (up to three rounds)</text>
+<g id="n:generator"><rect x="24" y="119" width="130" height="43" rx="3" fill="#edf1f5" stroke="#6f7b88"/><text x="89" y="135">Test generation agent</text><text x="89" y="149">Generate or repair tests from prompts</text></g>
+<g id="n:executor"><rect x="188" y="119" width="126" height="43" rx="3" fill="#edf1f5" stroke="#6f7b88"/><text x="251" y="135">Test execution agent</text><text x="251" y="149">pytest and coverage.py</text></g>
+<g id="n:gap"><rect x="348" y="119" width="119" height="43" rx="3" fill="#edf1f5" stroke="#6f7b88"/><text x="407.5" y="135">Coverage analysis agent</text><text x="407.5" y="149">Uncovered code and suggestions</text></g>
+<path d="M154 140H186" fill="none" stroke="#263445" stroke-width="1.2" marker-end="url(#arrow)"/><path d="M314 140H346" fill="none" stroke="#263445" stroke-width="1.2" marker-end="url(#arrow)"/>
+<g id="n:a2c"><rect x="24" y="200" width="193" height="47" rx="3" fill="#fff0da" stroke="#a76b18"/><text x="120.5" y="215">Actor-critic A2C</text><text x="120.5" y="229">8-dimensional state → one of four generation priorities</text><text x="120.5" y="241">Coverage gains, pass rate, and penalty → update</text></g>
+<g id="n:feedback"><rect x="257" y="200" width="210" height="47" rx="3" fill="white" stroke="#6f7b88"/><text x="362" y="216">Actual execution feedback</text><text x="362" y="230">Coverage, uncovered code, pass rate, failures</text><text x="362" y="242">Build the state and calculate the reward</text></g>
+<path d="M410 62V110H89V117" fill="none" stroke="#263445" marker-end="url(#arrow)"/>
+<path d="M407.5 162V198" fill="none" stroke="#263445" marker-end="url(#arrow)"/><path d="M257 224H219" fill="none" stroke="#263445" marker-end="url(#arrow)"/><path d="M89 200V164" fill="none" stroke="#263445" marker-end="url(#arrow)"/>
+<path id="e:gap-feedback" d="M467 152H477V180H130V164" fill="none" stroke="#263445" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<text x="282" y="176" fill="#182430">Feedback on uncovered code and failures</text>
+</g>
+<g id="c:output"><rect x="9" y="279" width="475" height="50" rx="4" fill="none" stroke="#a2abb5"/>
+<g id="n:stop"><text x="124" y="297">3  Keep the best result and check stopping conditions</text><text x="124" y="312">Target met, no progress, error, or three-round limit</text></g>
+<g id="n:output"><rect x="278" y="286" width="189" height="35" rx="3" fill="white" stroke="#6f7b88"/><text x="372.5" y="300">Return the round with highest coverage</text><text x="372.5" y="313">Break coverage ties using the test pass rate</text></g>
+<path d="M237 304H276" fill="none" stroke="#263445" marker-end="url(#arrow)"/>
+</g>
+<path d="M362 247V272H124V282" fill="none" stroke="#263445" marker-end="url(#arrow)"/>
+</g></svg>

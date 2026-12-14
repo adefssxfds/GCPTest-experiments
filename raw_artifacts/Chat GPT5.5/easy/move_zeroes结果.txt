@@ -1,0 +1,11 @@
+Coverage report: 81%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-11 12:13 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_move_zeroes.py	 	85%	80	12	0	 	74%	46	4	 	81%
+Total	 	85%	80	12	0	 	74%	46	4	 	81%
+coverage.py v7.15.0, created at 2026-07-11 12:13 +0800

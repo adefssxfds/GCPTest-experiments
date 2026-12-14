@@ -1,0 +1,12 @@
+Coverage report: 38%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:53 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\four_sum.py	 	29%	24	17	0	 	12%	16	2	 	22%
+test_medium\test_four_sum.py	 	100%	10	0	0	 	100%	0	0	 	100%
+Total	 	50%	34	17	0	 	13%	16	2	 	38%
+coverage.py v7.16.1, created at 2026-09-18 15:53 +0800

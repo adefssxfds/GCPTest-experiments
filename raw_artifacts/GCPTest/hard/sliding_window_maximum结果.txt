@@ -1,0 +1,60 @@
+Name                                         Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------------------------
+sliding_window_maximum.py                       39      3     24      3    90%   31, 39, 49
+----------------------------------------------------------------------------------------
+TOTAL                                           39      3     24      3    90%
+
+
+
+Function Coverage Report:
+========================================
+Function: max_sliding_window (lines 6-26) - Covered
+Function: max_sliding_window_heap (lines 29-44) - Covered
+Function: max_sliding_window_brute_force (lines 47-57) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 11 items
+
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_example_1 PASSED [  9%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_example_2 PASSED [ 18%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_heap_example_1 PASSED [ 27%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_heap_example_2 PASSED [ 36%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_brute_force_example_1 PASSED [ 45%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_brute_force_example_2 PASSED [ 54%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_empty_list PASSED [ 63%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_k_greater_than_length PASSED [ 72%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_negative_numbers FAILED [ 81%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_all_same_numbers PASSED [ 90%]
+session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_small_numbers PASSED [100%]
+
+=================================== FAILURES ===================================
+___________________ test_max_sliding_window_negative_numbers ___________________
+
+    def test_max_sliding_window_negative_numbers():
+        nums = [-1, -3, -5, -2, -4]
+        k = 3
+        expected = [-1, -3, -2]
+>       assert max_sliding_window(nums, k) == expected
+E       AssertionError: assert [-1, -2, -2] == [-1, -3, -2]
+E
+E         At index 1 diff: -2 != -3
+E
+E         Full diff:
+E           [
+E               -1,
+E         -     -3,...
+E
+E         ...Full output truncated (5 lines hidden), use '-vv' to show
+
+session_e03a83db/test_sliding_window_maximum.py:57: AssertionError
+=========================== short test summary info ============================
+FAILED session_e03a83db/test_sliding_window_maximum.py::test_max_sliding_window_negative_numbers
+========================= 1 failed, 10 passed in 0.04s =========================

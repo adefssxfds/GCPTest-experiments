@@ -1,0 +1,11 @@
+Coverage report: 94%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-14 17:42 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_search_insert_position.py	 	96%	24	1	0	 	90%	10	1	 	94%
+Total	 	96%	24	1	0	 	90%	10	1	 	94%
+coverage.py v7.15.0, created at 2026-07-14 17:42 +0800

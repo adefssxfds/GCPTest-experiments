@@ -1,0 +1,48 @@
+Name                                    Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------
+wildcard_matching.py                       17      0     14      0   100%
+-----------------------------------------------------------------------------------
+TOTAL                                      17      0     14      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.isMatch (lines 4-23) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_8a596822/test_wildcard_matching.py::test_isMatch_empty_string PASSED [ 14%]
+session_8a596822/test_wildcard_matching.py::test_isMatch_single_character PASSED [ 28%]
+session_8a596822/test_wildcard_matching.py::test_isMatch_with_question_mark PASSED [ 42%]
+session_8a596822/test_wildcard_matching.py::test_isMatch_with_asterisk PASSED [ 57%]
+session_8a596822/test_wildcard_matching.py::test_isMatch_with_multiple_asterisks PASSED [ 71%]
+session_8a596822/test_wildcard_matching.py::test_isMatch_with_asterisk_at_end PASSED [ 85%]
+session_8a596822/test_wildcard_matching.py::test_isMatch_with_asterisk_in_middle FAILED [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_isMatch_with_asterisk_in_middle _____________________
+
+    def test_isMatch_with_asterisk_in_middle():
+        """Test with input string and pattern with '*' character in the middle."""
+        s = "ab"
+        p = "a*ab"
+        solution = Solution()
+>       assert solution.isMatch(s, p) == True
+E       AssertionError: assert False == True
+E        +  where False = isMatch('ab', 'a*ab')
+E        +    where isMatch = <wildcard_matching.Solution object at 0xffff99637670>.isMatch
+
+session_8a596822/test_wildcard_matching.py:51: AssertionError
+=========================== short test summary info ============================
+FAILED session_8a596822/test_wildcard_matching.py::test_isMatch_with_asterisk_in_middle
+========================= 1 failed, 6 passed in 0.04s ==========================

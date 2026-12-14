@@ -1,0 +1,11 @@
+Coverage report: 98%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.1, created at 2026-07-16 15:31 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_climbing_stairs.py	 	99%	150	1	0	 	94%	34	2	 	98%
+Total	 	99%	150	1	0	 	94%	34	2	 	98%
+coverage.py v7.15.1, created at 2026-07-16 15:31 +0800

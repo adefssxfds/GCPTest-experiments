@@ -1,0 +1,11 @@
+Coverage report: 92%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-12 16:42 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_regular_expression_matching.py	 	97%	30	1	0	 	83%	18	3	 	92%
+Total	 	97%	30	1	0	 	83%	18	3	 	92%
+coverage.py v7.15.0, created at 2026-07-12 16:42 +0800

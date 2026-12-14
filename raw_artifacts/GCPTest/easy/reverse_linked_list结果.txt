@@ -1,0 +1,32 @@
+Name                                      Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------------------
+reverse_linked_list.py                       38      0     12      0   100%
+-------------------------------------------------------------------------------------
+TOTAL                                        38      0     12      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: ListNode.__init__ (lines 3-5) - Covered
+Function: reverse_list (lines 8-21) - Covered
+Function: reverse_list_recursive (lines 24-31) - Covered
+Function: reverse_list_stack (lines 34-51) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 4 items
+
+session_8283882c/test_reverse_linked_list.py::test_reverse_list PASSED   [ 25%]
+session_8283882c/test_reverse_linked_list.py::test_reverse_list_recursive PASSED [ 50%]
+session_8283882c/test_reverse_linked_list.py::test_reverse_list_stack PASSED [ 75%]
+session_8283882c/test_reverse_linked_list.py::test_ListNode PASSED       [100%]
+
+============================== 4 passed in 0.02s ===============================

@@ -1,0 +1,50 @@
+Name           Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------
+three_sum.py      19      0     10      0   100%
+----------------------------------------------------------
+TOTAL             19      0     10      0   100%
+
+Function Coverage Report:
+========================================
+Function: Solution.threeSum (lines 3-24) - Covered
+
+Overall function coverage: 100.00%
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_6adc5ca4
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+test_three_sum.py::test_threeSum_example1 PASSED                         [ 16%]
+test_three_sum.py::test_threeSum_example2 PASSED                         [ 33%]
+test_three_sum.py::test_threeSum_example3 PASSED                         [ 50%]
+test_three_sum.py::test_threeSum_empty_list PASSED                       [ 66%]
+test_three_sum.py::test_threeSum_single_element PASSED                   [ 83%]
+test_three_sum.py::test_threeSum_all_same_elements FAILED                [100%]
+
+================================== FAILURES ===================================
+_______________________ test_threeSum_all_same_elements _______________________
+
+    def test_threeSum_all_same_elements():
+        '''Test threeSum with all elements the same input and expected output'''
+        solution = Solution()
+        nums = [2, 2, 2]
+        expected_output = [[2, 2, 2]]
+>       assert set(tuple(x) for x in solution.threeSum(nums)) == set(tuple(x) for x in expected_output)
+E       AssertionError: assert set() == {(2, 2, 2)}
+E         
+E         Extra items in the right set:
+E         (2, 2, 2)
+E         
+E         Full diff:
+E         + set()
+E         - {...
+E         
+E         ...Full output truncated (6 lines hidden), use '-vv' to show
+
+test_three_sum.py:44: AssertionError
+=========================== short test summary info ===========================
+FAILED test_three_sum.py::test_threeSum_all_same_elements - AssertionError: a...
+========================= 1 failed, 5 passed in 0.28s =========================

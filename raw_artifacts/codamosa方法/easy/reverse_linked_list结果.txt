@@ -1,0 +1,13 @@
+Coverage report: 98%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:31 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+easy\reverse_linked_list.py	 	97%	38	1	0	 	92%	12	1	 	96%
+test_easy\test_reverse_linked_list.py	 	100%	60	0	0	 	100%	0	0	 	100%
+Total	 	99%	98	1	0	 	92%	12	1	 	98%
+coverage.py v7.16.1, created at 2026-09-18 15:31 +0800
+

@@ -1,0 +1,182 @@
+Name                                  Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------
+merge_intervals.py                       16      3      6      3    73%   7-8, 19
+---------------------------------------------------------------------------------
+TOTAL                                    16      3      6      3    73%
+
+
+
+Function Coverage Report:
+========================================
+Function: compare.__init__ (lines 2-3) - Covered
+Function: compare.__lt__ (lines 5-8) - Covered
+Function: Solution.merge (lines 11-20) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 9 items
+
+session_0a0b45f4/test_merge_intervals.py::test_merge_example1 FAILED     [ 11%]
+session_0a0b45f4/test_merge_intervals.py::test_merge_example2 FAILED     [ 22%]
+session_0a0b45f4/test_merge_intervals.py::test_merge_example3 FAILED     [ 33%]
+session_0a0b45f4/test_merge_intervals.py::test_merge_empty PASSED        [ 44%]
+session_0a0b45f4/test_merge_intervals.py::test_merge_single PASSED       [ 55%]
+session_0a0b45f4/test_merge_intervals.py::test_merge_no_overlap FAILED   [ 66%]
+session_0a0b45f4/test_merge_intervals.py::test_merge_all_overlap FAILED  [ 77%]
+session_0a0b45f4/test_merge_intervals.py::test_merge_one_overlap FAILED  [ 88%]
+session_0a0b45f4/test_merge_intervals.py::test_basic PASSED              [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_merge_example1 ______________________________
+
+    def test_merge_example1():
+        """Test merge with Example 1 input."""
+        intervals = [[1,3],[2,6],[8,10],[15,18]]
+        expected = [[1,6],[8,10],[15,18]]
+        solution = Solution()
+>       assert solution.merge(intervals) == expected
+
+session_0a0b45f4/test_merge_intervals.py:11:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+session_0a0b45f4/merge_intervals.py:13: in merge
+    intervals = sorted(intervals, key= compare)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <merge_intervals.compare object at 0xffffb4f0e080>
+other = <merge_intervals.compare object at 0xffffb4f0e1d0>
+
+    def __lt__(self, other):
+>       if self.interval.start == other.interval.start:
+E       AttributeError: 'list' object has no attribute 'start'. Did you mean: 'sort'?
+
+session_0a0b45f4/merge_intervals.py:6: AttributeError
+_____________________________ test_merge_example2 ______________________________
+
+    def test_merge_example2():
+        """Test merge with Example 2 input."""
+        intervals = [[1,4],[4,5]]
+        expected = [[1,5]]
+        solution = Solution()
+>       assert solution.merge(intervals) == expected
+
+session_0a0b45f4/test_merge_intervals.py:18:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+session_0a0b45f4/merge_intervals.py:13: in merge
+    intervals = sorted(intervals, key= compare)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <merge_intervals.compare object at 0xffffb4f0dc00>
+other = <merge_intervals.compare object at 0xffffb4f0df30>
+
+    def __lt__(self, other):
+>       if self.interval.start == other.interval.start:
+E       AttributeError: 'list' object has no attribute 'start'. Did you mean: 'sort'?
+
+session_0a0b45f4/merge_intervals.py:6: AttributeError
+_____________________________ test_merge_example3 ______________________________
+
+    def test_merge_example3():
+        """Test merge with Example 3 input."""
+        intervals = [[4,7],[1,4]]
+        expected = [[1,7]]
+        solution = Solution()
+>       assert solution.merge(intervals) == expected
+
+session_0a0b45f4/test_merge_intervals.py:25:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+session_0a0b45f4/merge_intervals.py:13: in merge
+    intervals = sorted(intervals, key= compare)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <merge_intervals.compare object at 0xffffb4ea2620>
+other = <merge_intervals.compare object at 0xffffb4ea3550>
+
+    def __lt__(self, other):
+>       if self.interval.start == other.interval.start:
+E       AttributeError: 'list' object has no attribute 'start'. Did you mean: 'sort'?
+
+session_0a0b45f4/merge_intervals.py:6: AttributeError
+____________________________ test_merge_no_overlap _____________________________
+
+    def test_merge_no_overlap():
+        """Test merge with no overlapping intervals."""
+        intervals = [[1,3],[5,7],[8,10]]
+        expected = [[1,3],[5,7],[8,10]]
+        solution = Solution()
+>       assert solution.merge(intervals) == expected
+
+session_0a0b45f4/test_merge_intervals.py:46:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+session_0a0b45f4/merge_intervals.py:13: in merge
+    intervals = sorted(intervals, key= compare)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <merge_intervals.compare object at 0xffffb4f0fc10>
+other = <merge_intervals.compare object at 0xffffb4f0f610>
+
+    def __lt__(self, other):
+>       if self.interval.start == other.interval.start:
+E       AttributeError: 'list' object has no attribute 'start'. Did you mean: 'sort'?
+
+session_0a0b45f4/merge_intervals.py:6: AttributeError
+____________________________ test_merge_all_overlap ____________________________
+
+    def test_merge_all_overlap():
+        """Test merge with all overlapping intervals."""
+        intervals = [[1,3],[2,4],[3,5]]
+        expected = [[1,5]]
+        solution = Solution()
+>       assert solution.merge(intervals) == expected
+
+session_0a0b45f4/test_merge_intervals.py:53:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+session_0a0b45f4/merge_intervals.py:13: in merge
+    intervals = sorted(intervals, key= compare)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <merge_intervals.compare object at 0xffffb4f0cd60>
+other = <merge_intervals.compare object at 0xffffb4f0fca0>
+
+    def __lt__(self, other):
+>       if self.interval.start == other.interval.start:
+E       AttributeError: 'list' object has no attribute 'start'. Did you mean: 'sort'?
+
+session_0a0b45f4/merge_intervals.py:6: AttributeError
+____________________________ test_merge_one_overlap ____________________________
+
+    def test_merge_one_overlap():
+        """Test merge with only one overlapping interval."""
+        intervals = [[1,3],[3,5]]
+        expected = [[1,5]]
+        solution = Solution()
+>       assert solution.merge(intervals) == expected
+
+session_0a0b45f4/test_merge_intervals.py:60:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+session_0a0b45f4/merge_intervals.py:13: in merge
+    intervals = sorted(intervals, key= compare)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <merge_intervals.compare object at 0xffffb4f0fb50>
+other = <merge_intervals.compare object at 0xffffb4f0e890>
+
+    def __lt__(self, other):
+>       if self.interval.start == other.interval.start:
+E       AttributeError: 'list' object has no attribute 'start'. Did you mean: 'sort'?
+
+session_0a0b45f4/merge_intervals.py:6: AttributeError
+=========================== short test summary info ============================
+FAILED session_0a0b45f4/test_merge_intervals.py::test_merge_example1 - Attrib...
+FAILED session_0a0b45f4/test_merge_intervals.py::test_merge_example2 - Attrib...
+FAILED session_0a0b45f4/test_merge_intervals.py::test_merge_example3 - Attrib...
+FAILED session_0a0b45f4/test_merge_intervals.py::test_merge_no_overlap - Attr...
+FAILED session_0a0b45f4/test_merge_intervals.py::test_merge_all_overlap - Att...
+FAILED session_0a0b45f4/test_merge_intervals.py::test_merge_one_overlap - Att...
+========================= 6 failed, 3 passed in 0.04s ==========================

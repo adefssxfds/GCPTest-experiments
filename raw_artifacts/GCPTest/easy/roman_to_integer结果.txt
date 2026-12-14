@@ -1,0 +1,29 @@
+Name                  Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------
+roman_to_integer.py      54      0     20      0   100%
+-----------------------------------------------------------------
+TOTAL                    54      0     20      0   100%
+Function Coverage Report:
+========================================
+Function: roman_to_int (lines 2-24) - Covered
+Function: roman_to_int_with_pairs (lines 27-50) - Covered
+Function: roman_to_int_reverse (lines 53-71) - Covered
+Function: roman_to_int_sum_and_subtract (lines 74-84) - Covered
+Function: roman_to_int_state_machine (lines 87-112) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_a6751897
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+test_roman_to_integer.py::test_basic PASSED                              [ 16%]
+test_roman_to_integer.py::test_roman_to_int PASSED                       [ 33%]
+test_roman_to_integer.py::test_roman_to_int_with_pairs PASSED            [ 50%]
+test_roman_to_integer.py::test_roman_to_int_reverse PASSED               [ 66%]
+test_roman_to_integer.py::test_roman_to_int_sum_and_subtract PASSED      [ 83%]
+test_roman_to_integer.py::test_roman_to_int_state_machine PASSED         [100%]
+
+============================== 6 passed in 0.07s ==============================

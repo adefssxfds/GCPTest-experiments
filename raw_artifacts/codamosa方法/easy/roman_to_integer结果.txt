@@ -1,0 +1,13 @@
+Coverage report: 60%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:31 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+easy\roman_to_integer.py	 	59%	54	22	0	 	25%	20	5	 	50%
+test_easy\test_roman_to_integer.py	 	100%	18	0	0	 	100%	0	0	 	100%
+Total	 	69%	72	22	0	 	25%	20	5	 	60%
+coverage.py v7.16.1, created at 2026-09-18 15:31 +0800
+

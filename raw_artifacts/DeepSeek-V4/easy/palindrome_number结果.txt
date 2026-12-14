@@ -1,0 +1,12 @@
+Coverage report: 99%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.14.1, created at 2026-07-11 16:24 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_palindrome_number.py	 	100%	283	0	0	 	98%	64	1	 	99%
+Total	 	100%	283	0	0	 	98%	64	1	 	100%
+coverage.py v7.14.1, created at 2026-07-11 16:24 +0800
+

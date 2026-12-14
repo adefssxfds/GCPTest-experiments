@@ -1,0 +1,110 @@
+Name                                              Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------------------
+convert_sorted_array_to_bst.py                       63      4     26      4    91%   27, 49, 79, 82
+---------------------------------------------------------------------------------------------
+TOTAL                                                63      4     26      4    91%
+
+
+
+Function Coverage Report:1
+========================================
+Function: TreeNode.__init__ (lines 3-6) - Covered
+Function: sorted_array_to_bst (lines 7-22) - Covered
+Function: construct_tree (lines 8-20) - Covered
+Function: sorted_array_to_bst_iterative (lines 25-44) - Covered
+Function: tree_to_array (lines 47-67) - Covered
+Function: is_balanced (lines 70-86) - Covered
+Function: height (lines 71-84) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 14 items
+
+session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_example_1 FAILED [  7%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_example_2 PASSED [ 14%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_iterative_example_1 FAILED [ 21%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_iterative_example_2 PASSED [ 28%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_tree_to_array_example_1 FAILED [ 35%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_tree_to_array_example_2 PASSED [ 42%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_is_balanced_example_1 PASSED [ 50%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_is_balanced_example_2 PASSED [ 57%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_TreeNode PASSED [ 64%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_example_3 PASSED [ 71%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_iterative_example_3 PASSED [ 78%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_is_balanced_example_3 PASSED [ 85%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_height_example_3 PASSED [ 92%]
+session_c4951869/test_convert_sorted_array_to_bst.py::test_tree_to_array_example_3 PASSED [100%]
+
+=================================== FAILURES ===================================
+______________________ test_sorted_array_to_bst_example_1 ______________________
+
+    def test_sorted_array_to_bst_example_1():
+        """Test sorted_array_to_bst with Example 1 input and expected output."""
+        nums = [-10, -3, 0, 5, 9]
+        expected = [0, -3, 9, -10, None, 5]
+        root = sorted_array_to_bst(nums)
+>       assert tree_to_array(root) == expected
+E       AssertionError: assert [0, -10, 5, N...-3, None, ...] == [0, -3, 9, -10, None, 5]
+E
+E         At index 1 diff: -10 != -3
+E         Left contains one more item: 9
+E
+E         Full diff:
+E           [
+E               0,...
+E
+E         ...Full output truncated (10 lines hidden), use '-vv' to show
+
+session_c4951869/test_convert_sorted_array_to_bst.py:9: AssertionError
+_________________ test_sorted_array_to_bst_iterative_example_1 _________________
+
+    def test_sorted_array_to_bst_iterative_example_1():
+        """Test sorted_array_to_bst_iterative with Example 1 input and expected output."""
+        nums = [-10, -3, 0, 5, 9]
+        expected = [0, -3, 9, -10, None, 5]
+        root = sorted_array_to_bst_iterative(nums)
+>       assert tree_to_array(root) == expected
+E       AssertionError: assert [0, -10, 5, N...-3, None, ...] == [0, -3, 9, -10, None, 5]
+E
+E         At index 1 diff: -10 != -3
+E         Left contains one more item: 9
+E
+E         Full diff:
+E           [
+E               0,...
+E
+E         ...Full output truncated (10 lines hidden), use '-vv' to show
+
+session_c4951869/test_convert_sorted_array_to_bst.py:23: AssertionError
+_________________________ test_tree_to_array_example_1 _________________________
+
+    def test_tree_to_array_example_1():
+        """Test tree_to_array with Example 1 input and expected output."""
+        nums = [-10, -3, 0, 5, 9]
+        root = sorted_array_to_bst(nums)
+        expected = [0, -3, 9, -10, None, 5]
+>       assert tree_to_array(root) == expected
+E       AssertionError: assert [0, -10, 5, N...-3, None, ...] == [0, -3, 9, -10, None, 5]
+E
+E         At index 1 diff: -10 != -3
+E         Left contains one more item: 9
+E
+E         Full diff:
+E           [
+E               0,...
+E
+E         ...Full output truncated (10 lines hidden), use '-vv' to show
+
+session_c4951869/test_convert_sorted_array_to_bst.py:37: AssertionError
+=========================== short test summary info ============================
+FAILED session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_example_1
+FAILED session_c4951869/test_convert_sorted_array_to_bst.py::test_sorted_array_to_bst_iterative_example_1
+FAILED session_c4951869/test_convert_sorted_array_to_bst.py::test_tree_to_array_example_1
+========================= 3 failed, 11 passed in 0.06s =========================

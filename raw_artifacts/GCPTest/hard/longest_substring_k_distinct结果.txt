@@ -1,0 +1,45 @@
+Name                                               Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------------------------------
+longest_substring_k_distinct.py                       18      0     10      0   100%
+----------------------------------------------------------------------------------------------
+TOTAL                                                 18      0     10      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.lengthOfLongestSubstringKDistinct (lines 2-22) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+session_ad8830d6/test_longest_substring_k_distinct.py::test_lengthOfLongestSubstringKDistinct_with_no_repeated_chars PASSED [ 16%]
+session_ad8830d6/test_longest_substring_k_distinct.py::test_lengthOfLongestSubstringKDistinct_with_all_repeated_chars PASSED [ 33%]
+session_ad8830d6/test_longest_substring_k_distinct.py::test_lengthOfLongestSubstringKDistinct_with_k_greater_than_length PASSED [ 50%]
+session_ad8830d6/test_longest_substring_k_distinct.py::test_lengthOfLongestSubstringKDistinct_with_k_equals_length PASSED [ 66%]
+session_ad8830d6/test_longest_substring_k_distinct.py::test_lengthOfLongestSubstringKDistinct_with_k_less_than_length PASSED [ 83%]
+session_ad8830d6/test_longest_substring_k_distinct.py::test_lengthOfLongestSubstringKDistinct_with_mixed_cases FAILED [100%]
+
+=================================== FAILURES ===================================
+___________ test_lengthOfLongestSubstringKDistinct_with_mixed_cases ____________
+
+    def test_lengthOfLongestSubstringKDistinct_with_mixed_cases():
+        '''Test the function with mixed cases of characters and k'''
+        sol = Solution()
+>       assert sol.lengthOfLongestSubstringKDistinct("abcadcacacaca", 3) == 7
+E       AssertionError: assert 11 == 7
+E        +  where 11 = lengthOfLongestSubstringKDistinct('abcadcacacaca', 3)
+E        +    where lengthOfLongestSubstringKDistinct = <longest_substring_k_distinct.Solution object at 0xffff7f3344f0>.lengthOfLongestSubstringKDistinct
+
+session_ad8830d6/test_longest_substring_k_distinct.py:32: AssertionError
+=========================== short test summary info ============================
+FAILED session_ad8830d6/test_longest_substring_k_distinct.py::test_lengthOfLongestSubstringKDistinct_with_mixed_cases
+========================= 1 failed, 5 passed in 0.02s ==========================

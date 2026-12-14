@@ -1,0 +1,12 @@
+Coverage report: 81%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:57 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\merge_intervals.py	 	75%	16	4	0	 	50%	6	1	 	68%
+test_medium\test_merge_intervals.py	 	100%	15	0	0	 	100%	0	0	 	100%
+Total	 	87%	31	4	0	 	50%	6	1	 	81%
+coverage.py v7.16.1, created at 2026-09-18 15:57 +0800

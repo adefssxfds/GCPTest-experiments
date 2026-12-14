@@ -1,0 +1,46 @@
+Name                              Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------
+decode_ways.py                       22      4     16      2    79%   7, 13-16
+-----------------------------------------------------------------------------
+TOTAL                                22      4     16      2    79%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.numDecodings (lines 3-30) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_3da95889/test_decode_ways.py::test_numDecodings_12 PASSED        [ 14%]
+session_3da95889/test_decode_ways.py::test_numDecodings_226 PASSED       [ 28%]
+session_3da95889/test_decode_ways.py::test_numDecodings_06 PASSED        [ 42%]
+session_3da95889/test_decode_ways.py::test_numDecodings_10 PASSED        [ 57%]
+session_3da95889/test_decode_ways.py::test_numDecodings_26 FAILED        [ 71%]
+session_3da95889/test_decode_ways.py::test_numDecodings_100 PASSED       [ 85%]
+session_3da95889/test_decode_ways.py::test_numDecodings_11106 PASSED     [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_numDecodings_26 _____________________________
+
+    def test_numDecodings_26():
+        '''Test case for input "26" expecting output 1, since "26" is "Z"'''
+>       assert Solution().numDecodings("26") == 0
+E       AssertionError: assert 2 == 0
+E        +  where 2 = numDecodings('26')
+E        +    where numDecodings = <decode_ways.Solution object at 0xffffbb753610>.numDecodings
+E        +      where <decode_ways.Solution object at 0xffffbb753610> = Solution()
+
+session_3da95889/test_decode_ways.py:24: AssertionError
+=========================== short test summary info ============================
+FAILED session_3da95889/test_decode_ways.py::test_numDecodings_26 - Assertion...
+========================= 1 failed, 6 passed in 0.02s ==========================

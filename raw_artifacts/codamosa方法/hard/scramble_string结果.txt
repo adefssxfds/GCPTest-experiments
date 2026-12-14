@@ -1,0 +1,12 @@
+Coverage report: 66%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:22 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\scramble_string.py	 	50%	20	10	0	 	33%	12	2	 	44%
+test_hard\test_scramble_string.py	 	100%	21	0	0	 	100%	0	0	 	100%
+Total	 	76%	41	10	0	 	33%	12	2	 	66%
+coverage.py v7.16.1, created at 2026-09-18 18:22 +0800

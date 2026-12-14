@@ -1,0 +1,12 @@
+Coverage report: 26%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:54 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\generate_parentheses.py	 	15%	13	11	0	 	0%	6	0	 	11%
+test_medium\test_generate_parentheses.py	 	100%	4	0	0	 	100%	0	0	 	100%
+Total	 	35%	17	11	0	 	0%	6	0	 	26%
+coverage.py v7.16.1, created at 2026-09-18 15:54 +0800

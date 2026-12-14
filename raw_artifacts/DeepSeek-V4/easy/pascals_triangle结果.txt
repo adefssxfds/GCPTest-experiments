@@ -1,0 +1,11 @@
+Coverage report: 95%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.14.1, created at 2026-07-12 15:40 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_pascals_triangle.py	 	95%	199	10	0	 	95%	60	3	 	95%
+Total	 	95%	199	10	0	 	95%	60	3	 	95%
+coverage.py v7.14.1, created at 2026-07-12 15:40 +0800

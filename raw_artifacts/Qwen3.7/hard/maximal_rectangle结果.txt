@@ -1,0 +1,12 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.2, created at 2026-07-16 16:06 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_maximal_rectangle.py	 	99%	81	1	0	 	91%	22	2	 	97%
+Total	 	99%	81	1	0	 	91%	22	2	 	97%
+coverage.py v7.15.2, created at 2026-07-16 16:06 +0800
+

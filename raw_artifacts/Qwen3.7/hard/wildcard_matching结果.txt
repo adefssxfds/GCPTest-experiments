@@ -1,0 +1,11 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.2, created at 2026-08-08 17:27 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_wildcard_matching.py	 	98%	51	1	0	 	94%	16	1	 	97%
+Total	 	98%	51	1	0	 	94%	16	1	 	97%
+coverage.py v7.15.2, created at 2026-08-08 17:27 +0800

@@ -1,0 +1,48 @@
+Name                                    Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------
+first_bad_version.py                       19      3      8      2    81%   11, 26-27
+-----------------------------------------------------------------------------------
+TOTAL                                      19      3      8      2    81%
+
+
+
+Function Coverage Report:
+========================================
+Function: is_bad_version (lines 1-2) - Not covered
+Function: first_bad_version (lines 4-15) - Covered
+Function: first_bad_version_alternative (lines 18-31) - Covered
+
+Overall function coverage: 66.67%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_7aa024ab/test_first_bad_version.py::test_is_bad_version PASSED   [ 14%]
+session_7aa024ab/test_first_bad_version.py::test_first_bad_version PASSED [ 28%]
+session_7aa024ab/test_first_bad_version.py::test_first_bad_version_alternative PASSED [ 42%]
+session_7aa024ab/test_first_bad_version.py::test_uncovered_lines PASSED  [ 57%]
+session_7aa024ab/test_first_bad_version.py::test_first_bad_version_edge_cases FAILED [ 71%]
+session_7aa024ab/test_first_bad_version.py::test_first_bad_version_performance PASSED [ 85%]
+session_7aa024ab/test_first_bad_version.py::test_basic PASSED            [100%]
+
+=================================== FAILURES ===================================
+______________________ test_first_bad_version_edge_cases _______________________
+
+    def test_first_bad_version_edge_cases():
+        # 测试边界情况
+        assert first_bad_version(0) == 1, "当版本号为0时,应返回1"
+>       assert first_bad_version_alternative(0) == 1, "当版本号为0时,应返回1"
+E       AssertionError: 当版本号为0时,应返回1
+E       assert 0 == 1
+E        +  where 0 = first_bad_version_alternative(0)
+
+session_7aa024ab/test_first_bad_version.py:56: AssertionError
+=========================== short test summary info ============================
+FAILED session_7aa024ab/test_first_bad_version.py::test_first_bad_version_edge_cases
+========================= 1 failed, 6 passed in 0.03s ==========================

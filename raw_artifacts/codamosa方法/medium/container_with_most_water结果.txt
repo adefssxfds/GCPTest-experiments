@@ -1,0 +1,12 @@
+Coverage report: 100%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:51 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\container_with_most_water.py	 	100%	37	0	0	 	100%	12	0	 	100%
+test_medium\test_container_with_most_water.py	 	100%	52	0	0	 	100%	0	0	 	100%
+Total	 	100%	89	0	0	 	100%	12	0	 	100%
+coverage.py v7.16.1, created at 2026-09-18 15:51 +0800

@@ -1,0 +1,32 @@
+Name                               Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------------------
+valid_number.py                        8      0      2      1    90%   5->exit
+------------------------------------------------------------------------------
+TOTAL                                  8      0      2      1    90%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.isNumber (lines 2-8) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_bf5d1de7/test_valid_number.py::test_isNumber_valid_numbers PASSED [ 14%]
+session_bf5d1de7/test_valid_number.py::test_isNumber_invalid_numbers PASSED [ 28%]
+session_bf5d1de7/test_valid_number.py::test_isNumber_empty_string PASSED [ 42%]
+session_bf5d1de7/test_valid_number.py::test_isNumber_space_string PASSED [ 57%]
+session_bf5d1de7/test_valid_number.py::test_isNumber_zero PASSED         [ 71%]
+session_bf5d1de7/test_valid_number.py::test_isNumber_negative_zero PASSED [ 85%]
+session_bf5d1de7/test_valid_number.py::test_isNumber_space_around_sign PASSED [100%]
+
+============================== 7 passed in 0.02s ===============================

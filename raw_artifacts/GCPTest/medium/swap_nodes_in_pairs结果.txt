@@ -1,0 +1,22 @@
+Name                     Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------
+swap_nodes_in_pairs.py      13      0      4      0   100%
+--------------------------------------------------------------------
+TOTAL                       13      0      4      0   100%
+Function Coverage Report:
+========================================
+Function: ListNode.__init__ (lines 2-4) - Covered
+Function: Solution.swapPairs (lines 7-18) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_adc13a0d
+plugins: cov-7.0.0
+collecting ... collected 2 items
+
+test_swap_nodes_in_pairs.py::test_ListNode PASSED                        [ 50%]
+test_swap_nodes_in_pairs.py::test_Solution_swapPairs PASSED              [100%]
+
+============================== 2 passed in 0.05s ==============================

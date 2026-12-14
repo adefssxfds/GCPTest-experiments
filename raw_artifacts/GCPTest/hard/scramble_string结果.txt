@@ -1,0 +1,43 @@
+Name                                  Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------
+scramble_string.py                       20      0     12      0   100%
+---------------------------------------------------------------------------------
+TOTAL                                    20      0     12      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.__init__ (lines 2-3) - Covered
+Function: Solution.isScramble (lines 5-22) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 5 items
+
+session_538cc0b3/test_scramble_string.py::test_isScramble_same_length PASSED [ 20%]
+session_538cc0b3/test_scramble_string.py::test_isScramble_different_length FAILED [ 40%]
+session_538cc0b3/test_scramble_string.py::test_isScramble_sorted PASSED  [ 60%]
+session_538cc0b3/test_scramble_string.py::test_isScramble_cache PASSED   [ 80%]
+session_538cc0b3/test_scramble_string.py::test_isScramble_single_character PASSED [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_isScramble_different_length _______________________
+
+    def test_isScramble_different_length():
+        '''Test isScramble with different length strings'''
+        solution = Solution()
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+session_538cc0b3/test_scramble_string.py:14: Failed
+=========================== short test summary info ============================
+FAILED session_538cc0b3/test_scramble_string.py::test_isScramble_different_length
+========================= 1 failed, 4 passed in 0.02s ==========================

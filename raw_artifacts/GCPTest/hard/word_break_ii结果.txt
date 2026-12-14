@@ -1,0 +1,35 @@
+Name                                Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------------
+word_break_ii.py                       21      0     14      0   100%
+-------------------------------------------------------------------------------
+TOTAL                                  21      0     14      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.wordBreak (lines 3-6) - Covered
+Function: Solution.dfs (lines 8-14) - Covered
+Function: Solution.check (lines 16-26) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 8 items
+
+session_349068f8/test_word_break_ii.py::test_wordBreak_example1 PASSED   [ 12%]
+session_349068f8/test_word_break_ii.py::test_wordBreak_example2 PASSED   [ 25%]
+session_349068f8/test_word_break_ii.py::test_wordBreak_example3 PASSED   [ 37%]
+session_349068f8/test_word_break_ii.py::test_dfs PASSED                  [ 50%]
+session_349068f8/test_word_break_ii.py::test_check PASSED                [ 62%]
+session_349068f8/test_word_break_ii.py::test_wordBreak_emptyString PASSED [ 75%]
+session_349068f8/test_word_break_ii.py::test_wordBreak_singleWord PASSED [ 87%]
+session_349068f8/test_word_break_ii.py::test_wordBreak_noMatch PASSED    [100%]
+
+============================== 8 passed in 0.02s ===============================

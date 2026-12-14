@@ -1,0 +1,13 @@
+Coverage report: 65%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:21 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+easy\minimum_depth_binary_tree.py	 	67%	43	14	0	 	39%	28	7	 	56%
+test_easy\test_minimum_depth_binary_tree.py	 	100%	18	0	0	 	100%	0	0	 	100%
+Total	 	77%	61	14	0	 	39%	28	7	 	65%
+coverage.py v7.16.1, created at 2026-09-18 15:21 +0800
+

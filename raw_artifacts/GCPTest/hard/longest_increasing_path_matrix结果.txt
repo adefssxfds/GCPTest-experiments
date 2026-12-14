@@ -1,0 +1,49 @@
+Name                                                 Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------------------------------------
+longest_increasing_path_matrix.py                       19      0     10      0   100%
+------------------------------------------------------------------------------------------------
+TOTAL                                                   19      0     10      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.longestIncreasingPath (lines 2-9) - Covered
+Function: Solution.dfs (lines 11-22) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_6ca5071f/test_longest_increasing_path_matrix.py::test_longestIncreasingPath_single_row PASSED [ 14%]
+session_6ca5071f/test_longest_increasing_path_matrix.py::test_longestIncreasingPath_single_column PASSED [ 28%]
+session_6ca5071f/test_longest_increasing_path_matrix.py::test_longestIncreasingPath_multiple_rows PASSED [ 42%]
+session_6ca5071f/test_longest_increasing_path_matrix.py::test_longestIncreasingPath_no_increasing_path FAILED [ 57%]
+session_6ca5071f/test_longest_increasing_path_matrix.py::test_dfs_single_element PASSED [ 71%]
+session_6ca5071f/test_longest_increasing_path_matrix.py::test_dfs_multiple_elements PASSED [ 85%]
+session_6ca5071f/test_longest_increasing_path_matrix.py::test_dfs_no_increasing_path PASSED [100%]
+
+=================================== FAILURES ===================================
+________________ test_longestIncreasingPath_no_increasing_path _________________
+
+    def test_longestIncreasingPath_no_increasing_path():
+        matrix = [[1, 2, 3],
+                  [4, 5, 6],
+                  [7, 8, 9]]
+        sol = Solution()
+>       assert sol.longestIncreasingPath(matrix) == 1
+E       assert 5 == 1
+E        +  where 5 = longestIncreasingPath([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+E        +    where longestIncreasingPath = <longest_increasing_path_matrix.Solution object at 0xffff98d33dc0>.longestIncreasingPath
+
+session_6ca5071f/test_longest_increasing_path_matrix.py:26: AssertionError
+=========================== short test summary info ============================
+FAILED session_6ca5071f/test_longest_increasing_path_matrix.py::test_longestIncreasingPath_no_increasing_path
+========================= 1 failed, 6 passed in 0.03s ==========================

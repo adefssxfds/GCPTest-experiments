@@ -1,0 +1,102 @@
+Name                                                      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------------------------
+test_easy\test_add_binary.py                                 18     14      0      0    22%   5-8, 11, 14-22
+test_easy\test_best_time_buy_sell_stock.py                   78     68      0      0    13%   5-12, 15-18, 21-31, 34-36, 39-54, 57-67, 70-72, 75-76, 79-88
+test_easy\test_binary_tree_inorder_traversal.py             116    106      0      0     9%   5-7, 10-12, 15-30, 33-40, 43-49, 52-61, 64-73, 76-95, 98-126
+test_easy\test_convert_sorted_array_to_bst.py                43     34      0      0    21%   5-12, 15-18, 21-23, 26-33, 36-38, 41-43, 46-47, 50-52
+test_easy\test_count_and_say.py                              16     11      0      0    31%   5-6, 9-10, 13-14, 17-21
+test_easy\test_first_bad_version.py                          21     16      0      0    24%   5-6, 9-13, 16-17, 20-26
+test_easy\test_invert_binary_tree.py                         20     15      0      0    25%   5-8, 11-13, 16-18, 21-25
+test_easy\test_length_of_last_word.py                        41     34      0      0    17%   5-9, 12-13, 16-17, 20-31, 34-35, 38-48
+test_easy\test_linked_list_cycle.py                          25     19      0      0    24%   5-7, 10-15, 18-20, 23-27, 30-31
+test_easy\test_longest_common_prefix.py                      80     68      0      0    15%   5-7, 10-22, 25-26, 29-33, 36-39, 42-46, 49-51, 54-55, 58-61, 64-70, 73-92
+test_easy\test_maximum_depth_binary_tree.py                  86     77      0      0    10%   5-10, 13-14, 17-28, 31-32, 35-47, 50-54, 57-69, 72-95
+test_easy\test_maximum_subarray.py                           56     48      0      0    14%   5-13, 16-21, 24-33, 36-38, 41-44, 47-51, 54-64
+test_easy\test_merge_two_sorted_lists.py                    116    107      0      0     8%   5-13, 16-20, 23-24, 27-45, 48-49, 52-90, 93-102, 105-125
+test_easy\test_minimum_depth_binary_tree.py                  18     13      0      0    28%   5-7, 10-14, 17-18, 21-23
+test_easy\test_missing_number.py                             13     10      0      0    23%   5-9, 12-16
+test_easy\test_move_zeroes.py                                26     20      0      0    23%   5-10, 13-17, 20-22, 25-28, 31-32
+test_easy\test_palindrome_number.py                         137    125      0      0     9%   5-11, 14-21, 24-31, 34-41, 44-47, 50-51, 54-55, 58-64, 67-95, 98-116, 119-149
+test_easy\test_pascals_triangle.py                           21     15      0      0    29%   5-6, 9-14, 17-18, 21-23, 26-27
+test_easy\test_plus_one.py                                   40     34      0      0    15%   5-7, 10-12, 15-26, 29-33, 36-46
+test_easy\test_remove_duplicates_from_sorted_list.py         94     85      0      0    10%   5-8, 11-27, 30-34, 37-65, 68-69, 72-78, 81-82, 85-103
+test_easy\test_remove_duplicates_sorted_array.py             74     63      0      0    15%   5-8, 11-15, 18-23, 26-35, 38-43, 46-48, 51-60, 63-68, 71-78, 81-85
+test_easy\test_remove_element.py                             16     12      0      0    25%   5-10, 13-15, 18-20
+test_easy\test_reverse_linked_list.py                        60     53      0      0    12%   5-7, 10-30, 33-34, 37-45, 48-49, 52-67
+test_easy\test_roman_to_integer.py                           18     13      0      0    28%   5-7, 10-12, 15-17, 20-23
+test_easy\test_same_tree.py                                  58     48      0      0    17%   5-6, 9-19, 22-27, 30-33, 36-45, 48-49, 52-54, 57-63, 66-68
+test_easy\test_search_insert_position.py                     39     33      0      0    15%   5-11, 14-17, 20-22, 25-36, 39-45
+test_easy\test_single_number.py                              45     38      0      0    16%   5-11, 14-22, 25-28, 31-36, 39-44, 47-52
+test_easy\test_sqrtx.py                                      28     22      0      0    21%   5-6, 9-16, 19-20, 23-29, 32-34
+test_easy\test_symmetric_tree.py                             49     41      0      0    16%   5-7, 10-11, 14-28, 31-38, 41-47, 50-53, 56-57
+test_easy\test_two_sum.py                                     0      0      0      0   100%
+test_easy\test_valid_palindrome.py                           63     53      0      0    16%   5-6, 9-14, 17-25, 28-29, 32-42, 45-47, 50-56, 59-64, 67-73
+test_easy\test_valid_parentheses.py                         150    137      0      0     9%   5-12, 15-16, 19-24, 27-28, 31-32, 35-58, 61-64, 67-75, 78-79, 82-97, 100-130, 133-163
+test_hard\test_binary_tree_maximum_path_sum.py               14     10      0      0    29%   5-8, 11-13, 16-18
+test_hard\test_count_smaller_numbers_after_self.py            0      0      0      0   100%
+test_hard\test_distinct_subsequences.py                      25     20      0      0    20%   5-10, 13-17, 20-21, 24-30
+test_hard\test_edit_distance.py                               0      0      0      0   100%
+test_hard\test_find_median_data_stream.py                    47     42      0      0    11%   5-10, 13-26, 29-47, 50-52
+test_hard\test_first_missing_positive.py                      0      0      0      0   100%
+test_hard\test_insert_interval.py                             4      2      0      0    50%   5-6
+test_hard\test_interleaving_string.py                        15     12      0      0    20%   5-9, 12-18
+test_hard\test_jump_game_ii.py                               11      8      0      0    27%   5-7, 10-14
+test_hard\test_longest_consecutive_sequence.py                6      4      0      0    33%   5-8
+test_hard\test_longest_increasing_path_matrix.py              0      0      0      0   100%
+test_hard\test_longest_substring_k_distinct.py               17     13      0      0    24%   5, 8-11, 14-21
+test_hard\test_longest_valid_parentheses.py                   0      0      0      0   100%
+test_hard\test_lru_cache.py                                  20     16      0      0    20%   5-8, 11-16, 19-24
+test_hard\test_maximal_rectangle.py                           8      5      0      0    38%   5-7, 10-11
+test_hard\test_merge_k_sorted_lists.py                       72     65      0      0    10%   5-9, 12-33, 36-47, 50-62, 65-67, 70-79
+test_hard\test_palindrome_partitioning_ii.py                 11      8      0      0    27%   5-7, 10-14
+test_hard\test_permutation_sequence.py                        3      1      0      0    67%   5
+test_hard\test_recover_binary_search_tree.py                  7      5      0      0    29%   5-9
+test_hard\test_regular_expression_matching.py                10      7      0      0    30%   5-8, 11-13
+test_hard\test_remove_invalid_parentheses.py                 23     18      0      0    22%   5-8, 11-14, 17-22, 25-28
+test_hard\test_reverse_nodes_in_k_group.py                   16     13      0      0    19%   5-15, 18-19
+test_hard\test_scramble_string.py                            21     16      0      0    24%   5-9, 12-15, 18-22, 25-26
+test_hard\test_serialize_deserialize_binary_tree.py           3      1      0      0    67%   5
+test_hard\test_skyline_problem.py                             8      5      0      0    38%   5, 8-11
+test_hard\test_sliding_window_maximum.py                     91     81      0      0    11%   5-9, 12-39, 42-46, 49-60, 63-65, 68-78, 81-83, 86-91, 94-101
+test_hard\test_substring_with_concatenation.py               29     23      0      0    21%   5-11, 14-16, 19, 22-25, 28-35
+test_hard\test_trapping_rain_water.py                        14     11      0      0    21%   5-12, 15-17
+test_hard\test_valid_number.py                                8      5      0      0    38%   5-8, 11
+test_hard\test_wildcard_matching.py                          22     18      0      0    18%   5-7, 10-17, 20-26
+test_hard\test_word_break_ii.py                               6      4      0      0    33%   5-8
+test_hard\test_word_ladder.py                                14     10      0      0    29%   5-8, 11-12, 15-18
+test_hard\test_word_search_ii.py                              5      2      0      0    60%   5, 8
+test_medium\test_add_two_numbers.py                          36     29      0      0    19%   5-6, 9-13, 16-23, 26-35, 38-40, 43
+test_medium\test_combination_sum.py                           7      5      0      0    29%   5-9
+test_medium\test_combination_sum_ii.py                        9      6      0      0    33%   5, 8-12
+test_medium\test_container_with_most_water.py                52     45      0      0    13%   5-14, 17-28, 31-35, 38-44, 47-51, 54-59
+test_medium\test_decode_ways.py                               8      5      0      0    38%   5-8, 11
+test_medium\test_find_first_and_last_position.py             23     18      0      0    22%   5-7, 10-13, 16-18, 21-28
+test_medium\test_four_sum.py                                 10      7      0      0    30%   5-10, 13
+test_medium\test_generate_parentheses.py                      4      2      0      0    50%   5-6
+test_medium\test_group_anagrams.py                            9      6      0      0    33%   5-8, 11-12
+test_medium\test_letter_combinations_phone_number.py          0      0      0      0   100%
+test_medium\test_longest_palindromic_substring.py           104     92      0      0    12%   5-6, 9-13, 16-20, 23-27, 30-39, 42-56, 59-64, 67-84, 87-89, 92-100, 103-116
+test_medium\test_longest_substring_without_repeating.py      22     17      0      0    23%   5-6, 9-14, 17-21, 24-27
+test_medium\test_maximum_subarray_kadane.py                   5      3      0      0    40%   5-7
+test_medium\test_merge_intervals.py                          15     10      0      0    33%   5-7, 10-12, 15, 18-20
+test_medium\test_min_stack.py                                33     28      0      0    15%   5-6, 9-15, 18-20, 23-38
+test_medium\test_minimum_path_sum.py                          9      6      0      0    33%   5-7, 10-12
+test_medium\test_next_permutation.py                         19     15      0      0    21%   5-9, 12-15, 18-23
+test_medium\test_permutations.py                              0      0      0      0   100%
+test_medium\test_remove_nth_node_from_end.py                 10      7      0      0    30%   5-10, 13
+test_medium\test_reverse_linked_list_ii.py                   13      9      0      0    31%   5-10, 13, 16-17
+test_medium\test_rotate_image.py                              0      0      0      0   100%
+test_medium\test_search_in_rotated_sorted_array.py           22     17      0      0    23%   5-10, 13-18, 21-24, 27
+test_medium\test_sort_colors.py                               9      6      0      0    33%   5-7, 10-12
+test_medium\test_spiral_matrix.py                            22     17      0      0    23%   5-8, 11-16, 19-24, 27
+test_medium\test_subsets.py                                   8      5      0      0    38%   5-7, 10-11
+test_medium\test_swap_nodes_in_pairs.py                      11      7      0      0    36%   5, 8-10, 13-15
+test_medium\test_three_sum.py                                17     13      0      0    24%   5-13, 16, 19-21
+test_medium\test_three_sum_closest.py                         7      5      0      0    29%   5-9
+test_medium\test_unique_paths.py                              3      1      0      0    67%   5
+test_medium\test_unique_paths_ii.py                          20     16      0      0    20%   5-8, 11-14, 17-24
+test_medium\test_word_break.py                               37     30      0      0    19%   5-7, 10-12, 15-26, 29-32, 35-38, 41-44
+test_medium\test_word_search.py                               6      4      0      0    33%   5-8
+test_medium\test_zigzag_conversion.py                        91     82      0      0    10%   5-14, 17-22, 25-31, 34-36, 39-41, 44-56, 59-78, 81-100
+-----------------------------------------------------------------------------------------------------
+TOTAL                                                      2836   2370      0      0    16%

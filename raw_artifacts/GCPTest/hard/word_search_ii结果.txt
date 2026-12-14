@@ -1,0 +1,61 @@
+Name                                 Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------
+word_search_ii.py                       39      0     20      2    97%   11->19, 15->17
+--------------------------------------------------------------------------------
+TOTAL                                   39      0     20      2    97%
+
+
+
+Function Coverage Report:
+========================================
+Function: TrieNode.__init__ (lines 2-3) - Covered
+Function: Trie.__init__ (lines 6-8) - Covered
+Function: Trie.insert (lines 10-19) - Covered
+Function: Solution.helper (lines 22-30) - Covered
+Function: Solution.findWords (lines 32-43) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_1c910a57/test_word_search_ii.py::test_insert FAILED              [ 14%]
+session_1c910a57/test_word_search_ii.py::test_helper PASSED              [ 28%]
+session_1c910a57/test_word_search_ii.py::test_findWords_example1 PASSED  [ 42%]
+session_1c910a57/test_word_search_ii.py::test_findWords_example2 PASSED  [ 57%]
+session_1c910a57/test_word_search_ii.py::test_TrieNode PASSED            [ 71%]
+session_1c910a57/test_word_search_ii.py::test_Trie_insert FAILED         [ 85%]
+session_1c910a57/test_word_search_ii.py::test_Solution PASSED            [100%]
+
+=================================== FAILURES ===================================
+_________________________________ test_insert __________________________________
+
+    def test_insert():
+        trie = Trie()
+        trie.insert("test")
+>       assert trie.root.links[ord('t') - ord('a')].value == "test"
+E       AssertionError: assert None == 'test'
+E        +  where None = <word_search_ii.TrieNode object at 0xffffa643ee90>.value
+
+session_1c910a57/test_word_search_ii.py:9: AssertionError
+_______________________________ test_Trie_insert _______________________________
+
+    def test_Trie_insert():
+        trie = Trie()
+        trie.insert("hello")
+        trie.insert("world")
+>       assert trie.root.links[ord('h') - ord('a')].value == "hello"
+E       AssertionError: assert None == 'hello'
+E        +  where None = <word_search_ii.TrieNode object at 0xffffa64b3880>.value
+
+session_1c910a57/test_word_search_ii.py:47: AssertionError
+=========================== short test summary info ============================
+FAILED session_1c910a57/test_word_search_ii.py::test_insert - AssertionError:...
+FAILED session_1c910a57/test_word_search_ii.py::test_Trie_insert - AssertionE...
+========================= 2 failed, 5 passed in 0.03s ==========================

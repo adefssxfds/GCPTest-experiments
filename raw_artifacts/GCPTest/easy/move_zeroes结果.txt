@@ -1,0 +1,90 @@
+Name             Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------
+move_zeroes.py      29      2     24      2    92%   22-23
+------------------------------------------------------------
+TOTAL               29      2     24      2    92%
+Function Coverage Report:
+========================================
+Function: move_zeroes (lines 2-12) - Covered
+Function: move_zeroes_optimal (lines 15-23) - Covered
+Function: move_zeroes_stable (lines 26-37) - Covered
+Function: move_zeroes_two_pass (lines 40-55) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_a6751897
+plugins: cov-7.0.0
+collecting ... collected 18 items
+
+test_move_zeroes.py::test_move_zeroes PASSED                             [  5%]
+test_move_zeroes.py::test_move_zeroes_optimal FAILED                     [ 11%]
+test_move_zeroes.py::test_move_zeroes_stable PASSED                      [ 16%]
+test_move_zeroes.py::test_move_zeroes_two_pass PASSED                    [ 22%]
+test_move_zeroes.py::test_move_zeroes_empty PASSED                       [ 27%]
+test_move_zeroes.py::test_move_zeroes_optimal_empty PASSED               [ 33%]
+test_move_zeroes.py::test_move_zeroes_stable_empty PASSED                [ 38%]
+test_move_zeroes.py::test_move_zeroes_two_pass_empty PASSED              [ 44%]
+test_move_zeroes.py::test_move_zeroes_all_zeros PASSED                   [ 50%]
+test_move_zeroes.py::test_move_zeroes_optimal_all_zeros PASSED           [ 55%]
+test_move_zeroes.py::test_move_zeroes_stable_all_zeros PASSED            [ 61%]
+test_move_zeroes.py::test_move_zeroes_two_pass_all_zeros PASSED          [ 66%]
+test_move_zeroes.py::test_move_zeroes_negative PASSED                    [ 72%]
+test_move_zeroes.py::test_move_zeroes_optimal_negative FAILED            [ 77%]
+test_move_zeroes.py::test_move_zeroes_stable_negative PASSED             [ 83%]
+test_move_zeroes.py::test_move_zeroes_two_pass_negative PASSED           [ 88%]
+test_move_zeroes.py::test_move_zeroes_cover_line_22 PASSED               [ 94%]
+test_move_zeroes.py::test_move_zeroes_cover_line_23 PASSED               [100%]
+
+================================== FAILURES ===================================
+__________________________ test_move_zeroes_optimal ___________________________
+
+    def test_move_zeroes_optimal():
+        '''Test move_zeroes_optimal function with example 1 input'''
+        nums = [0, 1, 0, 3, 12]
+>       move_zeroes_optimal(nums)
+
+test_move_zeroes.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+nums = [0, 1, 0, 3, 12]
+
+    def move_zeroes_optimal(nums: List[int]) -> None:
+        if not nums:
+            return
+        for right in range(len(nums)):
+            if nums[right] != 0:
+    
+>               if left != right:
+                   ^^^^
+E               UnboundLocalError: cannot access local variable 'left' where it is not associated with a value
+
+move_zeroes.py:21: UnboundLocalError
+______________________ test_move_zeroes_optimal_negative ______________________
+
+    def test_move_zeroes_optimal_negative():
+        '''Test move_zeroes_optimal function with negative numbers'''
+        nums = [-1, 0, -2, 3, 0]
+>       move_zeroes_optimal(nums)
+
+test_move_zeroes.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+nums = [-1, 0, -2, 3, 0]
+
+    def move_zeroes_optimal(nums: List[int]) -> None:
+        if not nums:
+            return
+        for right in range(len(nums)):
+            if nums[right] != 0:
+    
+>               if left != right:
+                   ^^^^
+E               UnboundLocalError: cannot access local variable 'left' where it is not associated with a value
+
+move_zeroes.py:21: UnboundLocalError
+=========================== short test summary info ===========================
+FAILED test_move_zeroes.py::test_move_zeroes_optimal - UnboundLocalError: can...
+FAILED test_move_zeroes.py::test_move_zeroes_optimal_negative - UnboundLocalE...
+======================== 2 failed, 16 passed in 0.13s =========================

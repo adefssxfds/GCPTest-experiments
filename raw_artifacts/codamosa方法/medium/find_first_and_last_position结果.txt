@@ -1,0 +1,12 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:52 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\find_first_and_last_position.py	 	96%	27	1	0	 	94%	16	1	 	95%
+test_medium\test_find_first_and_last_position.py	 	100%	23	0	0	 	100%	0	0	 	100%
+Total	 	98%	50	1	0	 	94%	16	1	 	97%
+coverage.py v7.16.1, created at 2026-09-18 15:52 +0800

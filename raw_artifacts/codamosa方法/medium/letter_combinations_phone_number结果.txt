@@ -1,0 +1,12 @@
+Coverage report: 100%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:33 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\letter_combinations_phone_number.py	 	100%	16	0	0	 	100%	8	0	 	100%
+test_medium\test_letter_combinations_phone_number.py	 	100%	10	0	0	 	100%	0	0	 	100%
+Total	 	100%	26	0	0	 	100%	8	0	 	100%
+coverage.py v7.16.1, created at 2026-09-18 18:33 +0800

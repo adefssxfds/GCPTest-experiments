@@ -1,0 +1,11 @@
+Coverage report: 95%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-14 15:56 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_longest_palindromic_substring.py	 	97%	99	3	0	 	92%	50	4	 	95%
+Total	 	97%	99	3	0	 	92%	50	4	 	95%
+coverage.py v7.15.0, created at 2026-07-14 15:56 +0800

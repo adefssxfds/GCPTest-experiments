@@ -1,0 +1,12 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.14.1, created at 2026-07-11 15:48 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_convert_sorted_array_to_bst.py	 	98%	235	5	0	 	93%	44	3	 	97%
+Total	 	98%	235	5	0	 	93%	44	3	 	97%
+coverage.py v7.14.1, created at 2026-07-11 15:48 +0800
+

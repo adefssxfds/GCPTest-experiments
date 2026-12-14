@@ -1,0 +1,51 @@
+Name                Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------
+missing_number.py      16      0      2      0   100%
+---------------------------------------------------------------
+TOTAL                  16      0      2      0   100%
+Function Coverage Report:
+========================================
+Function: missing_number (lines 2-6) - Covered
+Function: missing_number_xor (lines 9-13) - Covered
+Function: missing_number_set (lines 16-20) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_a6751897
+plugins: cov-7.0.0
+collecting ... collected 18 items
+
+test_missing_number.py::test_missing_number_example_1 PASSED             [  5%]
+test_missing_number.py::test_missing_number_example_2 PASSED             [ 11%]
+test_missing_number.py::test_missing_number_example_3 PASSED             [ 16%]
+test_missing_number.py::test_missing_number_empty PASSED                 [ 22%]
+test_missing_number.py::test_missing_number_single PASSED                [ 27%]
+test_missing_number.py::test_missing_number_full_range PASSED            [ 33%]
+test_missing_number.py::test_missing_number_xor_example_1 PASSED         [ 38%]
+test_missing_number.py::test_missing_number_xor_example_2 PASSED         [ 44%]
+test_missing_number.py::test_missing_number_xor_example_3 PASSED         [ 50%]
+test_missing_number.py::test_missing_number_xor_empty PASSED             [ 55%]
+test_missing_number.py::test_missing_number_xor_single FAILED            [ 61%]
+test_missing_number.py::test_missing_number_xor_full_range PASSED        [ 66%]
+test_missing_number.py::test_missing_number_set_example_1 PASSED         [ 72%]
+test_missing_number.py::test_missing_number_set_example_2 PASSED         [ 77%]
+test_missing_number.py::test_missing_number_set_example_3 PASSED         [ 83%]
+test_missing_number.py::test_missing_number_set_empty PASSED             [ 88%]
+test_missing_number.py::test_missing_number_set_single PASSED            [ 94%]
+test_missing_number.py::test_missing_number_set_full_range PASSED        [100%]
+
+================================== FAILURES ===================================
+_______________________ test_missing_number_xor_single ________________________
+
+    def test_missing_number_xor_single():
+        nums = [0]
+>       assert missing_number_xor(nums) == 0
+E       assert 1 == 0
+E        +  where 1 = missing_number_xor([0])
+
+test_missing_number.py:46: AssertionError
+=========================== short test summary info ===========================
+FAILED test_missing_number.py::test_missing_number_xor_single - assert 1 == 0
+======================== 1 failed, 17 passed in 0.12s =========================

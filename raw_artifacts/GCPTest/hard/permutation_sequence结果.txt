@@ -1,0 +1,33 @@
+Name                                       Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------------
+permutation_sequence.py                       20      1     12      1    94%   13
+--------------------------------------------------------------------------------------
+TOTAL                                         20      1     12      1    94%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.getPermutation (lines 4-28) - Covered
+Function: Solution.permute (lines 11-22) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_06a69fde/test_permutation_sequence.py::test_getPermutation_n3_k1 PASSED [ 14%]
+session_06a69fde/test_permutation_sequence.py::test_getPermutation_n3_k2 PASSED [ 28%]
+session_06a69fde/test_permutation_sequence.py::test_getPermutation_n3_k6 PASSED [ 42%]
+session_06a69fde/test_permutation_sequence.py::test_getPermutation_n4_k9 PASSED [ 57%]
+session_06a69fde/test_permutation_sequence.py::test_getPermutation_n1_k1 PASSED [ 71%]
+session_06a69fde/test_permutation_sequence.py::test_getPermutation_n2_k2 PASSED [ 85%]
+session_06a69fde/test_permutation_sequence.py::test_getPermutation_n4_k24 PASSED [100%]
+
+============================== 7 passed in 0.02s ===============================

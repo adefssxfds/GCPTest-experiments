@@ -1,0 +1,12 @@
+Coverage report: 79%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:09 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\lru_cache.py	 	73%	41	11	0	 	50%	6	3	 	70%
+test_hard\test_lru_cache.py	 	100%	20	0	0	 	100%	0	0	 	100%
+Total	 	82%	61	11	0	 	50%	6	3	 	79%
+coverage.py v7.16.1, created at 2026-09-18 18:09 +0800

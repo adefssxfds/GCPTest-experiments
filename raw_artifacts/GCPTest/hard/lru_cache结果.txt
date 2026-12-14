@@ -1,0 +1,87 @@
+Name                            Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------
+lru_cache.py                       41      0      6      0   100%
+---------------------------------------------------------------------------
+TOTAL                              41      0      6      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Node.__init__ (lines 2-6) - Covered
+Function: LRUCache.__init__ (lines 10-16) - Covered
+Function: LRUCache.get (lines 19-25) - Covered
+Function: LRUCache.put (lines 28-39) - Covered
+Function: LRUCache.add (lines 41-46) - Covered
+Function: LRUCache.remove (lines 48-51) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 9 items
+
+session_770dba2d/test_lru_cache.py::test_node_methods PASSED             [ 11%]
+session_770dba2d/test_lru_cache.py::test_lrucache_init PASSED            [ 22%]
+session_770dba2d/test_lru_cache.py::test_lrucache_get_nonexistent_key PASSED [ 33%]
+session_770dba2d/test_lru_cache.py::test_lrucache_get_existent_key FAILED [ 44%]
+session_770dba2d/test_lru_cache.py::test_lrucache_put_new_key PASSED     [ 55%]
+session_770dba2d/test_lru_cache.py::test_lrucache_put_existent_key PASSED [ 66%]
+session_770dba2d/test_lru_cache.py::test_lrucache_evict PASSED           [ 77%]
+session_770dba2d/test_lru_cache.py::test_lrucache_add_node PASSED        [ 88%]
+session_770dba2d/test_lru_cache.py::test_lrucache_remove_node FAILED     [100%]
+
+=================================== FAILURES ===================================
+________________________ test_lrucache_get_existent_key ________________________
+
+    def test_lrucache_get_existent_key():
+        cache = LRUCache(2)
+        node1 = Node(1, 2)
+        node2 = Node(2, 3)
+        cache.mapping[1] = node1
+        cache.mapping[2] = node2
+>       cache.remove(node1)
+
+session_770dba2d/test_lru_cache.py:34:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <lru_cache.LRUCache object at 0xffffb6f80af0>
+node = <lru_cache.Node object at 0xffffb6f81510>
+
+    def remove(self, node):
+        prev_node = node.prev
+>       prev_node.next = node.next
+E       AttributeError: 'NoneType' object has no attribute 'next'
+
+session_770dba2d/lru_cache.py:50: AttributeError
+__________________________ test_lrucache_remove_node ___________________________
+
+    def test_lrucache_remove_node():
+        cache = LRUCache(2)
+        node1 = Node(1, 1)
+        node2 = Node(2, 2)
+        cache.mapping[1] = node1
+        cache.mapping[2] = node2
+>       cache.remove(node1)
+
+session_770dba2d/test_lru_cache.py:70:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <lru_cache.LRUCache object at 0xffffb6f0fa60>
+node = <lru_cache.Node object at 0xffffb6f0f970>
+
+    def remove(self, node):
+        prev_node = node.prev
+>       prev_node.next = node.next
+E       AttributeError: 'NoneType' object has no attribute 'next'
+
+session_770dba2d/lru_cache.py:50: AttributeError
+=========================== short test summary info ============================
+FAILED session_770dba2d/test_lru_cache.py::test_lrucache_get_existent_key - A...
+FAILED session_770dba2d/test_lru_cache.py::test_lrucache_remove_node - Attrib...
+========================= 2 failed, 7 passed in 0.04s ==========================

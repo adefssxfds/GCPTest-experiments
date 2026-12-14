@@ -1,0 +1,91 @@
+Name                                 Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------
+symmetric_tree.py                       34      1     16      1    96%   41
+--------------------------------------------------------------------------------
+TOTAL                                   34      1     16      1    96%
+
+
+
+Function Coverage Report:
+========================================
+Function: TreeNode.__init__ (lines 3-6) - Covered
+Function: is_symmetric (lines 9-23) - Covered
+Function: is_mirror (lines 13-21) - Covered
+Function: is_symmetric_iterative (lines 26-48) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 18 items
+
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_true PASSED   [  5%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_false PASSED  [ 11%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_single_node PASSED [ 16%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_iterative_true PASSED [ 22%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_iterative_false PASSED [ 27%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_iterative_single_node PASSED [ 33%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_true FAILED      [ 38%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_false FAILED     [ 44%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_single_node FAILED [ 50%]
+session_8ddf09d2/test_symmetric_tree.py::test_TreeNode PASSED            [ 55%]
+session_8ddf09d2/test_symmetric_tree.py::test_TreeNode_with_left_and_right PASSED [ 61%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_empty_tree PASSED [ 66%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_symmetric_iterative_empty_tree PASSED [ 72%]
+session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_iterative_empty_tree FAILED [ 77%]
+session_8ddf09d2/test_symmetric_tree.py::test_create_tree PASSED         [ 83%]
+session_8ddf09d2/test_symmetric_tree.py::test_create_tree_with_left_and_right PASSED [ 88%]
+session_8ddf09d2/test_symmetric_tree.py::test_create_tree_symmetric PASSED [ 94%]
+session_8ddf09d2/test_symmetric_tree.py::test_create_tree_asymmetric PASSED [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_is_mirror_true ______________________________
+
+    def test_is_mirror_true():
+        '''Test is_mirror with true symmetric trees'''
+        root1 = create_tree([1, 2, 2])
+        root2 = create_tree([2, 1, 2])
+>       assert is_mirror(root1.left, root2.right) == True
+E       NameError: name 'is_mirror' is not defined
+
+session_8ddf09d2/test_symmetric_tree.py:62: NameError
+_____________________________ test_is_mirror_false _____________________________
+
+    def test_is_mirror_false():
+        '''Test is_mirror with false symmetric trees'''
+        root1 = create_tree([1, 2, 3])
+        root2 = create_tree([2, 3, 1])
+>       assert is_mirror(root1.left, root2.right) == False
+E       NameError: name 'is_mirror' is not defined
+
+session_8ddf09d2/test_symmetric_tree.py:68: NameError
+__________________________ test_is_mirror_single_node __________________________
+
+    def test_is_mirror_single_node():
+        '''Test is_mirror with single node tree'''
+        root1 = create_tree([1])
+        root2 = create_tree([1])
+>       assert is_mirror(root1.left, root2.right) == True
+E       NameError: name 'is_mirror' is not defined
+
+session_8ddf09d2/test_symmetric_tree.py:74: NameError
+_____________________ test_is_mirror_iterative_empty_tree ______________________
+
+    def test_is_mirror_iterative_empty_tree():
+        # 测试空树
+        root = None
+>       assert is_mirror(root, root) == True
+E       NameError: name 'is_mirror' is not defined
+
+session_8ddf09d2/test_symmetric_tree.py:118: NameError
+=========================== short test summary info ============================
+FAILED session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_true - NameErr...
+FAILED session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_false - NameEr...
+FAILED session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_single_node - ...
+FAILED session_8ddf09d2/test_symmetric_tree.py::test_is_mirror_iterative_empty_tree
+========================= 4 failed, 14 passed in 0.07s =========================

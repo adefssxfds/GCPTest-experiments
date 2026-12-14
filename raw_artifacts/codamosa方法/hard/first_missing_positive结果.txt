@@ -1,0 +1,12 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:41 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\first_missing_positive.py	 	93%	14	1	0	 	92%	12	1	 	92%
+test_hard\test_first_missing_positive.py	 	100%	53	0	0	 	100%	0	0	 	100%
+Total	 	99%	67	1	0	 	92%	12	1	 	97%
+coverage.py v7.16.1, created at 2026-09-18 18:41 +0800

@@ -1,0 +1,12 @@
+Coverage report: 25%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:23 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\skyline_problem.py	 	21%	42	33	0	 	0%	18	0	 	15%
+test_hard\test_skyline_problem.py	 	100%	8	0	0	 	100%	0	0	 	100%
+Total	 	34%	50	33	0	 	0%	18	0	 	25%
+coverage.py v7.16.1, created at 2026-09-18 18:23 +0800

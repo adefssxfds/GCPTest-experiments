@@ -1,0 +1,47 @@
+Name                              Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------
+word_search.py                       20      0     14      0   100%
+-----------------------------------------------------------------------------
+TOTAL                                20      0     14      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.exist (lines 2-9) - Covered
+Function: Solution.dfs (lines 11-27) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+session_ac320e38/test_word_search.py::test_exist_abcced PASSED           [ 16%]
+session_ac320e38/test_word_search.py::test_exist_see PASSED              [ 33%]
+session_ac320e38/test_word_search.py::test_exist_abcb PASSED             [ 50%]
+session_ac320e38/test_word_search.py::test_dfs_abcced_row_0_col_0 PASSED [ 66%]
+session_ac320e38/test_word_search.py::test_dfs_see_row_1_col_1 FAILED    [ 83%]
+session_ac320e38/test_word_search.py::test_dfs_abcb_row_0_col_3 PASSED   [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_dfs_see_row_1_col_1 ___________________________
+
+    def test_dfs_see_row_1_col_1():
+        board = [["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]]
+        word = "SEE"
+        solution = Solution()
+>       assert solution.dfs(board, word, 1, 1, 0) == True
+E       AssertionError: assert False == True
+E        +  where False = dfs([['A', 'B', 'C', 'E'], ['S', 'F', 'C', 'S'], ['A', 'D', 'E', 'E']], 'SEE', 1, 1, 0)
+E        +    where dfs = <word_search.Solution object at 0xffff87939570>.dfs
+
+session_ac320e38/test_word_search.py:32: AssertionError
+=========================== short test summary info ============================
+FAILED session_ac320e38/test_word_search.py::test_dfs_see_row_1_col_1 - Asser...
+========================= 1 failed, 5 passed in 0.03s ==========================

@@ -1,0 +1,30 @@
+Name                                           Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------------------------------
+reverse_nodes_in_k_group.py                       18      0     10      0   100%
+------------------------------------------------------------------------------------------
+TOTAL                                             18      0     10      0   100%
+
+
+Function Coverage Report:
+========================================
+Function: ListNode.__init__ (lines 2-4) - Not covered
+Function: Solution.reverseKGroup (lines 7-19) - Covered
+
+Overall function coverage: 50.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 5 items
+
+session_d112ba37/test_reverse_nodes_in_k_group.py::test_ListNode PASSED  [ 20%]
+session_d112ba37/test_reverse_nodes_in_k_group.py::test_reverseKGroup_empty_list PASSED [ 40%]
+session_d112ba37/test_reverse_nodes_in_k_group.py::test_reverseKGroup_single_node PASSED [ 60%]
+session_d112ba37/test_reverse_nodes_in_k_group.py::test_reverseKGroup_even_k PASSED [ 80%]
+session_d112ba37/test_reverse_nodes_in_k_group.py::test_reverseKGroup_odd_k PASSED [100%]
+
+============================== 5 passed in 0.02s ===============================

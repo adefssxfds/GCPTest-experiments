@@ -1,0 +1,59 @@
+Name              Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------
+rotate_image.py      13      0      6      0   100%
+-------------------------------------------------------------
+TOTAL                13      0      6      0   100%
+
+Function Coverage Report:
+========================================
+Function: Solution.rotate (lines 3-16) - Covered
+
+Overall function coverage: 100.00%
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_6adc5ca4
+plugins: cov-7.0.0
+collecting ... collected 5 items
+
+test_rotate_image.py::test_rotate_example1 PASSED                        [ 20%]
+test_rotate_image.py::test_rotate_example2 PASSED                        [ 40%]
+test_rotate_image.py::test_rotate_odd_size_matrix FAILED                 [ 60%]
+test_rotate_image.py::test_rotate_matrix_with_negative_numbers PASSED    [ 80%]
+test_rotate_image.py::test_rotate_matrix_with_zero PASSED                [100%]
+
+================================== FAILURES ===================================
+_________________________ test_rotate_odd_size_matrix _________________________
+
+    def test_rotate_odd_size_matrix():
+        '''Test rotation of a matrix with an odd size'''
+        matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12]]
+        solution = Solution()
+>       solution.rotate(matrix)
+
+test_rotate_image.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <rotate_image.Solution object at 0x0000027709F7E480>
+matrix = [[10, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12]]
+
+    def rotate(self, matrix):
+        n = len(matrix)
+        if n%2 == 0:
+            m = n//2
+        else:
+            m = n//2 + 1
+    
+        for i in range(n//2):
+            for j in range(m):
+                temp = matrix[i][j]
+                matrix[i][j] = matrix[n-j-1][i]
+>               matrix[n-j-1][i] = matrix[n-i-1][n-j-1]
+                                   ^^^^^^^^^^^^^^^^^^^^
+E               IndexError: list index out of range
+
+rotate_image.py:14: IndexError
+=========================== short test summary info ===========================
+FAILED test_rotate_image.py::test_rotate_odd_size_matrix - IndexError: list i...
+========================= 1 failed, 4 passed in 0.09s =========================

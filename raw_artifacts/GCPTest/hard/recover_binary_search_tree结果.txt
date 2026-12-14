@@ -1,0 +1,32 @@
+Name                                             Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------------------
+recover_binary_search_tree.py                       15      0      8      0   100%
+--------------------------------------------------------------------------------------------
+TOTAL                                               15      0      8      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.recoverTree (lines 3-19) - Covered
+Function: Solution.inorder (lines 6-15) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+session_b81c79b4/test_recover_binary_search_tree.py::test_recoverTree_example1 PASSED [ 16%]
+session_b81c79b4/test_recover_binary_search_tree.py::test_recoverTree_example2 PASSED [ 33%]
+session_b81c79b4/test_recover_binary_search_tree.py::test_recoverTree_incorrect_structure PASSED [ 50%]
+session_b81c79b4/test_recover_binary_search_tree.py::test_inorder_example1 PASSED [ 66%]
+session_b81c79b4/test_recover_binary_search_tree.py::test_inorder_example2 PASSED [ 83%]
+session_b81c79b4/test_recover_binary_search_tree.py::test_inorder_incorrect_structure PASSED [100%]
+
+============================== 6 passed in 0.02s ===============================

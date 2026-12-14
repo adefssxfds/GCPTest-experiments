@@ -1,0 +1,37 @@
+Name                                    Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------
+three_sum_closest.py                       20      0     10      0   100%
+-----------------------------------------------------------------------------------
+TOTAL                                      20      0     10      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.threeSumClosest (lines 2-27) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 12 items
+
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_example1 PASSED [  8%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_example2 PASSED [ 16%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_negative_numbers PASSED [ 25%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_exact_match PASSED [ 33%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_boundary_conditions PASSED [ 41%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_multiple_elements PASSED [ 50%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_all_same_elements PASSED [ 58%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_large_numbers PASSED [ 66%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_negative_target PASSED [ 75%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_zero_target PASSED [ 83%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_duplicates PASSED [ 91%]
+session_066cef0e/test_three_sum_closest.py::test_threeSumClosest_sorted_input PASSED [100%]
+
+============================== 12 passed in 0.03s ==============================

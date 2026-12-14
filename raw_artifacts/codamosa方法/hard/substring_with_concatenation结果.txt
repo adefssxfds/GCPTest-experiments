@@ -1,0 +1,12 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:24 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\substring_with_concatenation.py	 	96%	27	1	0	 	94%	18	1	 	96%
+test_hard\test_substring_with_concatenation.py	 	100%	29	0	0	 	100%	0	0	 	100%
+Total	 	98%	56	1	0	 	94%	18	1	 	97%
+coverage.py v7.16.1, created at 2026-09-18 18:24 +0800

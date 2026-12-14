@@ -1,0 +1,12 @@
+Coverage report: 31%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 17:58 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\count_smaller_numbers_after_self.py	 	30%	30	21	0	 	0%	10	0	 	22%
+test_hard\test_count_smaller_numbers_after_self.py	 	100%	5	0	0	 	100%	0	0	 	100%
+Total	 	40%	35	21	0	 	0%	10	0	 	31%
+coverage.py v7.16.1, created at 2026-09-18 17:58 +0800

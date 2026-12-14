@@ -1,0 +1,30 @@
+Name                              Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------
+word_ladder.py                       26      0     20      0   100%
+-----------------------------------------------------------------------------
+TOTAL                                26      0     20      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.ladderLength (lines 2-31) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 5 items
+
+session_4d4a5971/test_word_ladder.py::test_ladderLength_beginEndSame PASSED [ 20%]
+session_4d4a5971/test_word_ladder.py::test_ladderLength_endWordNotInList PASSED [ 40%]
+session_4d4a5971/test_word_ladder.py::test_ladderLength_multipleSteps PASSED [ 60%]
+session_4d4a5971/test_word_ladder.py::test_ladderLength_noSolution PASSED [ 80%]
+session_4d4a5971/test_word_ladder.py::test_ladderLength_multipleSteps_withBeginWordNotInList PASSED [100%]
+
+============================== 5 passed in 0.02s ===============================

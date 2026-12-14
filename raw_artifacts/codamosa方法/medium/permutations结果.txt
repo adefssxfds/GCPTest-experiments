@@ -1,0 +1,12 @@
+Coverage report: 100%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:35 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\permutations.py	 	100%	11	0	0	 	100%	8	0	 	100%
+test_medium\test_permutations.py	 	100%	29	0	0	 	100%	0	0	 	100%
+Total	 	100%	40	0	0	 	100%	8	0	 	100%
+coverage.py v7.16.1, created at 2026-09-18 18:35 +0800

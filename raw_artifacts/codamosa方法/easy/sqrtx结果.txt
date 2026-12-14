@@ -1,0 +1,12 @@
+Coverage report: 100%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:43 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+easy\sqrtx.py	 	100%	21	0	0	 	100%	12	0	 	100%
+test_easy\test_sqrtx.py	 	100%	28	0	0	 	100%	0	0	 	100%
+Total	 	100%	49	0	0	 	100%	12	0	 	100%
+coverage.py v7.16.1, created at 2026-09-18 15:43 +0800

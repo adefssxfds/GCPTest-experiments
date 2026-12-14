@@ -1,0 +1,12 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:26 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+easy\remove_duplicates_from_sorted_list.py	 	95%	37	2	0	 	88%	16	2	 	92%
+test_easy\test_remove_duplicates_from_sorted_list.py	 	100%	94	0	0	 	100%	0	0	 	100%
+Total	 	98%	131	2	0	 	88%	16	2	 	97%
+coverage.py v7.16.1, created at 2026-09-18 15:26 +0800

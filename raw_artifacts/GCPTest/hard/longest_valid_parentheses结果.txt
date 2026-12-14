@@ -1,0 +1,63 @@
+Name                                            Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------------------------
+longest_valid_parentheses.py                       11      0      6      0   100%
+-------------------------------------------------------------------------------------------
+TOTAL                                              11      0      6      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.longestValidParentheses (lines 2-14) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 10 items
+
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_example1 PASSED [ 10%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_example2 PASSED [ 20%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_empty_string PASSED [ 30%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_single_character PASSED [ 40%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_mixed_string PASSED [ 50%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_long_string PASSED [ 60%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_all_open_parentheses PASSED [ 70%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_all_close_parentheses FAILED [ 80%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_alternating_parentheses PASSED [ 90%]
+session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_mixed_case PASSED [100%]
+
+=================================== FAILURES ===================================
+______________ test_longestValidParentheses_all_close_parentheses ______________
+
+    def test_longestValidParentheses_all_close_parentheses():
+        """Test the longestValidParentheses function with all close parentheses."""
+        s = ")" * 10000
+        solution = Solution()
+>       assert solution.longestValidParentheses(s) == 0
+
+session_a3e4d78b/test_longest_valid_parentheses.py:51:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <longest_valid_parentheses.Solution object at 0xffff88a1af50>
+s = ')))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))...))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))'
+
+    def longestValidParentheses(self, s):
+        stack, result = [-1], 0
+
+        for index in range(len(s)):
+            if s[index] == '(':
+                stack.append(index)
+            else:
+>               currIndex = stack.pop()
+E               IndexError: pop from empty list
+
+session_a3e4d78b/longest_valid_parentheses.py:9: IndexError
+=========================== short test summary info ============================
+FAILED session_a3e4d78b/test_longest_valid_parentheses.py::test_longestValidParentheses_all_close_parentheses
+========================= 1 failed, 9 passed in 0.04s ==========================

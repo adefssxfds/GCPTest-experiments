@@ -1,0 +1,13 @@
+Coverage report: 25%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:27 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\word_search_ii.py	 	28%	39	28	0	 	0%	20	0	 	19%
+test_hard\test_word_search_ii.py	 	100%	5	0	0	 	100%	0	0	 	100%
+Total	 	36%	44	28	0	 	0%	20	0	 	25%
+coverage.py v7.16.1, created at 2026-09-18 18:27 +0800
+

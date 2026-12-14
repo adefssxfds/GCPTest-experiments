@@ -1,0 +1,12 @@
+Coverage report: 23%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 16:14 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\unique_paths.py	 	18%	11	9	0	 	0%	8	0	 	11%
+test_medium\test_unique_paths.py	 	100%	3	0	0	 	100%	0	0	 	100%
+Total	 	36%	14	9	0	 	0%	8	0	 	23%
+coverage.py v7.16.1, created at 2026-09-18 16:14 +0800

@@ -1,0 +1,12 @@
+Coverage report: 88%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:58 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\minimum_path_sum.py	 	87%	15	2	0	 	80%	10	2	 	84%
+test_medium\test_minimum_path_sum.py	 	100%	9	0	0	 	100%	0	0	 	100%
+Total	 	92%	24	2	0	 	80%	10	2	 	88%
+coverage.py v7.16.1, created at 2026-09-18 15:58 +0800

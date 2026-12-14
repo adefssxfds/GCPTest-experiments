@@ -1,0 +1,104 @@
+Name                            Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------
+min_stack.py                       73      0     34      0   100%
+---------------------------------------------------------------------------
+TOTAL                              73      0     34      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: MinStack.__init__ (lines 4-6) - Covered
+Function: MinStack.push (lines 8-11) - Covered
+Function: MinStack.pop (lines 13-20) - Covered
+Function: MinStack.top (lines 22-25) - Covered
+Function: MinStack.getMin (lines 27-31) - Covered
+Function: MinStackOptimized.__init__ (lines 35-38) - Covered
+Function: MinStackOptimized.push (lines 40-49) - Covered
+Function: MinStackOptimized.pop (lines 51-62) - Covered
+Function: MinStackOptimized.top (lines 64-73) - Covered
+Function: MinStackOptimized.getMin (lines 75-79) - Covered
+Function: MinStackTuples.__init__ (lines 84-85) - Covered
+Function: MinStackTuples.push (lines 87-92) - Covered
+Function: MinStackTuples.pop (lines 94-96) - Covered
+Function: MinStackTuples.top (lines 98-101) - Covered
+Function: MinStackTuples.getMin (lines 103-106) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 12 items
+
+session_b731e06f/test_min_stack.py::test_MinStack_push PASSED            [  8%]
+session_b731e06f/test_min_stack.py::test_MinStack_pop FAILED             [ 16%]
+session_b731e06f/test_min_stack.py::test_MinStack_top PASSED             [ 25%]
+session_b731e06f/test_min_stack.py::test_MinStack_getMin PASSED          [ 33%]
+session_b731e06f/test_min_stack.py::test_MinStackOptimized_push PASSED   [ 41%]
+session_b731e06f/test_min_stack.py::test_MinStackOptimized_pop FAILED    [ 50%]
+session_b731e06f/test_min_stack.py::test_MinStackOptimized_top PASSED    [ 58%]
+session_b731e06f/test_min_stack.py::test_MinStackOptimized_getMin PASSED [ 66%]
+session_b731e06f/test_min_stack.py::test_MinStackTuples_push PASSED      [ 75%]
+session_b731e06f/test_min_stack.py::test_MinStackTuples_pop FAILED       [ 83%]
+session_b731e06f/test_min_stack.py::test_MinStackTuples_top PASSED       [ 91%]
+session_b731e06f/test_min_stack.py::test_MinStackTuples_getMin PASSED    [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_MinStack_pop _______________________________
+
+    def test_MinStack_pop():
+        stack = MinStack()
+        stack.push(1)
+        stack.push(2)
+        stack.push(0)
+        stack.pop()
+        assert stack.top() == 2
+        stack.pop()
+        assert stack.top() == 1
+        stack.pop()
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+session_b731e06f/test_min_stack.py:24: Failed
+__________________________ test_MinStackOptimized_pop __________________________
+
+    def test_MinStackOptimized_pop():
+        stack = MinStackOptimized()
+        stack.push(1)
+        stack.push(2)
+        stack.push(0)
+        stack.pop()
+        assert stack.top() == 2
+        stack.pop()
+        assert stack.top() == 1
+        stack.pop()
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+session_b731e06f/test_min_stack.py:71: Failed
+___________________________ test_MinStackTuples_pop ____________________________
+
+    def test_MinStackTuples_pop():
+        stack = MinStackTuples()
+        stack.push(1)
+        stack.push(2)
+        stack.push(0)
+        stack.pop()
+        assert stack.top() == 2
+        stack.pop()
+        assert stack.top() == 1
+        stack.pop()
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+session_b731e06f/test_min_stack.py:118: Failed
+=========================== short test summary info ============================
+FAILED session_b731e06f/test_min_stack.py::test_MinStack_pop - Failed: DID NO...
+FAILED session_b731e06f/test_min_stack.py::test_MinStackOptimized_pop - Faile...
+FAILED session_b731e06f/test_min_stack.py::test_MinStackTuples_pop - Failed: ...
+========================= 3 failed, 9 passed in 0.05s ==========================

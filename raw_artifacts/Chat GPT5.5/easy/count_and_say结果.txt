@@ -1,0 +1,11 @@
+Coverage report: 98%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-10 18:15 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_count_and_say.py	 	100%	57	0	0	 	92%	24	2	 	98%
+Total	 	100%	57	0	0	 	92%	24	2	 	98%
+coverage.py v7.15.0, created at 2026-07-10 18:15 +0800

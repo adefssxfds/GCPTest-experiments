@@ -1,0 +1,207 @@
+SonarQube-Style Quality Scores for Test Files
+================================================================================
+
+82/100 (A) - ./easy/test_add_binary.py
+  Errors: 0, Warnings: 0, Conventions: 9, Refactors: 0
+64/100 (C) - ./easy/test_best_time_buy_sell_stock.py
+  Errors: 0, Warnings: 2, Conventions: 13, Refactors: 0
+2/100 (E) - ./easy/test_binary_tree_inorder_traversal.py
+  Errors: 0, Warnings: 2, Conventions: 44, Refactors: 0
+75/100 (B) - ./easy/test_climbing_stairs.py
+  Errors: 0, Warnings: 3, Conventions: 5, Refactors: 0
+29/100 (E) - ./easy/test_convert_sorted_array_to_bst.py
+  Errors: 0, Warnings: 11, Conventions: 8, Refactors: 0
+96/100 (A) - ./easy/test_count_and_say.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+64/100 (C) - ./easy/test_first_bad_version.py
+  Errors: 0, Warnings: 2, Conventions: 13, Refactors: 0
+43/100 (D) - ./easy/test_invert_binary_tree.py
+  Errors: 0, Warnings: 3, Conventions: 21, Refactors: 0
+96/100 (A) - ./easy/test_length_of_last_word.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+64/100 (C) - ./easy/test_linked_list_cycle.py
+  Errors: 0, Warnings: 2, Conventions: 13, Refactors: 0
+98/100 (A) - ./easy/test_longest_common_prefix.py
+  Errors: 0, Warnings: 0, Conventions: 1, Refactors: 0
+58/100 (C) - ./easy/test_maximum_depth_binary_tree.py
+  Errors: 0, Warnings: 2, Conventions: 16, Refactors: 0
+42/100 (D) - ./easy/test_maximum_subarray.py
+  Errors: 0, Warnings: 0, Conventions: 29, Refactors: 0
+78/100 (B) - ./easy/test_merge_two_sorted_lists.py
+  Errors: 0, Warnings: 2, Conventions: 6, Refactors: 0
+78/100 (B) - ./easy/test_minimum_depth_binary_tree.py
+  Errors: 0, Warnings: 2, Conventions: 6, Refactors: 0
+60/100 (C) - ./easy/test_missing_number.py
+  Errors: 0, Warnings: 0, Conventions: 20, Refactors: 0
+74/100 (B) - ./easy/test_move_zeroes.py
+  Errors: 0, Warnings: 2, Conventions: 8, Refactors: 0
+96/100 (A) - ./easy/test_palindrome_number.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+78/100 (B) - ./easy/test_pascals_triangle.py
+  Errors: 0, Warnings: 0, Conventions: 11, Refactors: 0
+90/100 (A) - ./easy/test_plus_one.py
+  Errors: 0, Warnings: 0, Conventions: 5, Refactors: 0
+80/100 (A) - ./easy/test_remove_duplicates_from_sorted_list (2).py
+  Errors: 0, Warnings: 0, Conventions: 10, Refactors: 0
+46/100 (D) - ./easy/test_remove_duplicates_sorted_array.py
+  Errors: 0, Warnings: 0, Conventions: 27, Refactors: 0
+94/100 (A) - ./easy/test_remove_element.py
+  Errors: 0, Warnings: 0, Conventions: 3, Refactors: 0
+82/100 (A) - ./easy/test_reverse_linked_list.py
+  Errors: 0, Warnings: 0, Conventions: 9, Refactors: 0
+76/100 (B) - ./easy/test_roman_to_integer.py
+  Errors: 0, Warnings: 2, Conventions: 7, Refactors: 0
+64/100 (C) - ./easy/test_same_tree.py
+  Errors: 0, Warnings: 2, Conventions: 13, Refactors: 0
+82/100 (A) - ./easy/test_search_insert_position.py
+  Errors: 0, Warnings: 0, Conventions: 9, Refactors: 0
+84/100 (A) - ./easy/test_single_number (1).py
+  Errors: 0, Warnings: 2, Conventions: 3, Refactors: 0
+96/100 (A) - ./easy/test_sqrtx.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+6/100 (E) - ./easy/test_symmetric_tree.py
+  Errors: 4, Warnings: 0, Conventions: 27, Refactors: 0
+88/100 (A) - ./easy/test_two_sum.py
+  Errors: 0, Warnings: 0, Conventions: 6, Refactors: 0
+96/100 (A) - ./easy/test_valid_palindrome.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+96/100 (A) - ./easy/test_valid_parentheses.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+66/100 (C) - ./hard/test_binary_tree_maximum_path_sum.py
+  Errors: 3, Warnings: 0, Conventions: 2, Refactors: 0
+84/100 (A) - ./hard/test_count_smaller_numbers_after_self.py
+  Errors: 0, Warnings: 0, Conventions: 8, Refactors: 0
+84/100 (A) - ./hard/test_distinct_subsequences.py
+  Errors: 0, Warnings: 0, Conventions: 8, Refactors: 0
+76/100 (B) - ./hard/test_edit_distance.py
+  Errors: 0, Warnings: 0, Conventions: 12, Refactors: 0
+38/100 (D) - ./hard/test_find_median_data_stream.py
+  Errors: 0, Warnings: 2, Conventions: 26, Refactors: 0
+86/100 (A) - ./hard/test_first_missing_positive.py
+  Errors: 0, Warnings: 0, Conventions: 7, Refactors: 0
+59/100 (C) - ./hard/test_insert_interval.py
+  Errors: 1, Warnings: 1, Conventions: 13, Refactors: 0
+72/100 (B) - ./hard/test_interleaving_string.py
+  Errors: 0, Warnings: 0, Conventions: 14, Refactors: 0
+62/100 (C) - ./hard/test_interleaving_string_copy.py
+  Errors: 1, Warnings: 0, Conventions: 14, Refactors: 0
+63/100 (C) - ./hard/test_jump_game_ii.py
+  Errors: 0, Warnings: 3, Conventions: 11, Refactors: 0
+80/100 (A) - ./hard/test_longest_consecutive_sequence.py
+  Errors: 0, Warnings: 0, Conventions: 10, Refactors: 0
+74/100 (B) - ./hard/test_longest_increasing_path_matrix.py
+  Errors: 0, Warnings: 0, Conventions: 13, Refactors: 0
+84/100 (A) - ./hard/test_longest_substring_k_distinct.py
+  Errors: 0, Warnings: 0, Conventions: 8, Refactors: 0
+71/100 (B) - ./hard/test_longest_valid_parentheses.py
+  Errors: 0, Warnings: 1, Conventions: 12, Refactors: 0
+76/100 (B) - ./hard/test_lru_cache.py
+  Errors: 0, Warnings: 0, Conventions: 12, Refactors: 0
+71/100 (B) - ./hard/test_maximal_rectangle.py
+  Errors: 0, Warnings: 1, Conventions: 12, Refactors: 0
+54/100 (C) - ./hard/test_merge_k_sorted_lists.py
+  Errors: 0, Warnings: 0, Conventions: 23, Refactors: 0
+82/100 (A) - ./hard/test_palindrome_partitioning_ii.py
+  Errors: 0, Warnings: 0, Conventions: 9, Refactors: 0
+65/100 (C) - ./hard/test_permutation_sequence.py
+  Errors: 0, Warnings: 1, Conventions: 15, Refactors: 0
+47/100 (D) - ./hard/test_recover_binary_search_tree.py
+  Errors: 0, Warnings: 4, Conventions: 15, Refactors: 1
+72/100 (B) - ./hard/test_regular_expression_matching.py
+  Errors: 0, Warnings: 0, Conventions: 14, Refactors: 0
+67/100 (C) - ./hard/test_remove_invalid_parentheses.py
+  Errors: 0, Warnings: 1, Conventions: 14, Refactors: 0
+76/100 (B) - ./hard/test_reverse_nodes_in_k_group.py
+  Errors: 0, Warnings: 0, Conventions: 12, Refactors: 0
+70/100 (B) - ./hard/test_scramble_string.py
+  Errors: 0, Warnings: 0, Conventions: 15, Refactors: 0
+72/100 (B) - ./hard/test_serialize_deserialize_binary_tree.py
+  Errors: 0, Warnings: 0, Conventions: 14, Refactors: 0
+80/100 (A) - ./hard/test_skyline_problem.py
+  Errors: 0, Warnings: 2, Conventions: 5, Refactors: 0
+72/100 (B) - ./hard/test_sliding_window_maximum.py
+  Errors: 0, Warnings: 0, Conventions: 14, Refactors: 0
+68/100 (C) - ./hard/test_substring_with_concatenation.py
+  Errors: 0, Warnings: 0, Conventions: 16, Refactors: 0
+80/100 (A) - ./hard/test_trapping_rain_water.py
+  Errors: 0, Warnings: 0, Conventions: 10, Refactors: 0
+66/100 (C) - ./hard/test_valid_number.py
+  Errors: 0, Warnings: 0, Conventions: 17, Refactors: 0
+68/100 (C) - ./hard/test_wildcard_matching.py
+  Errors: 0, Warnings: 0, Conventions: 16, Refactors: 0
+52/100 (C) - ./hard/test_word_break_ii.py
+  Errors: 0, Warnings: 0, Conventions: 24, Refactors: 0
+84/100 (A) - ./hard/test_word_ladder.py
+  Errors: 0, Warnings: 0, Conventions: 8, Refactors: 0
+67/100 (C) - ./hard/test_word_search_ii.py
+  Errors: 0, Warnings: 1, Conventions: 14, Refactors: 0
+70/100 (B) - ./medium/test_add_two_numbers.py
+  Errors: 0, Warnings: 2, Conventions: 10, Refactors: 0
+70/100 (B) - ./medium/test_combination_sum.py
+  Errors: 0, Warnings: 0, Conventions: 15, Refactors: 0
+67/100 (C) - ./medium/test_combination_sum_ii.py
+  Errors: 0, Warnings: 1, Conventions: 14, Refactors: 0
+96/100 (A) - ./medium/test_container_with_most_water.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+79/100 (B) - ./medium/test_decode_ways.py
+  Errors: 0, Warnings: 1, Conventions: 8, Refactors: 0
+80/100 (A) - ./medium/test_find_first_and_last_position.py
+  Errors: 0, Warnings: 0, Conventions: 10, Refactors: 0
+71/100 (B) - ./medium/test_four_sum.py
+  Errors: 0, Warnings: 1, Conventions: 12, Refactors: 0
+86/100 (A) - ./medium/test_generate_parentheses.py
+  Errors: 0, Warnings: 0, Conventions: 7, Refactors: 0
+96/100 (A) - ./medium/test_group_anagrams.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+94/100 (A) - ./medium/test_letter_combinations_phone_number.py
+  Errors: 0, Warnings: 0, Conventions: 3, Refactors: 0
+66/100 (C) - ./medium/test_longest_palindromic_substring.py
+  Errors: 0, Warnings: 4, Conventions: 7, Refactors: 0
+70/100 (B) - ./medium/test_longest_substring_without_repeating.py
+  Errors: 0, Warnings: 0, Conventions: 15, Refactors: 0
+84/100 (A) - ./medium/test_maximum_subarray_kadane.py
+  Errors: 0, Warnings: 0, Conventions: 8, Refactors: 0
+86/100 (A) - ./medium/test_merge_intervals.py
+  Errors: 0, Warnings: 2, Conventions: 2, Refactors: 0
+48/100 (D) - ./medium/test_min_stack.py
+  Errors: 0, Warnings: 0, Conventions: 26, Refactors: 0
+68/100 (C) - ./medium/test_minimum_path_sum.py
+  Errors: 0, Warnings: 0, Conventions: 16, Refactors: 0
+75/100 (B) - ./medium/test_next_permutation.py
+  Errors: 0, Warnings: 1, Conventions: 10, Refactors: 0
+92/100 (A) - ./medium/test_permutations.py
+  Errors: 0, Warnings: 0, Conventions: 4, Refactors: 0
+44/100 (D) - ./medium/test_remove_nth_node_from_end.py
+  Errors: 0, Warnings: 1, Conventions: 24, Refactors: 1
+88/100 (A) - ./medium/test_reverse_linked_list_ii.py
+  Errors: 0, Warnings: 0, Conventions: 6, Refactors: 0
+96/100 (A) - ./medium/test_rotate_image.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+91/100 (A) - ./medium/test_search_in_rotated_sorted_array.py
+  Errors: 0, Warnings: 1, Conventions: 2, Refactors: 0
+80/100 (A) - ./medium/test_sort_colors.py
+  Errors: 0, Warnings: 0, Conventions: 10, Refactors: 0
+86/100 (A) - ./medium/test_spiral_matrix.py
+  Errors: 0, Warnings: 0, Conventions: 7, Refactors: 0
+96/100 (A) - ./medium/test_subsets.py
+  Errors: 0, Warnings: 0, Conventions: 2, Refactors: 0
+88/100 (A) - ./medium/test_swap_nodes_in_pairs.py
+  Errors: 0, Warnings: 0, Conventions: 6, Refactors: 0
+84/100 (A) - ./medium/test_three_sum.py
+  Errors: 0, Warnings: 0, Conventions: 8, Refactors: 0
+48/100 (D) - ./medium/test_three_sum_closest.py
+  Errors: 0, Warnings: 0, Conventions: 26, Refactors: 0
+84/100 (A) - ./medium/test_unique_paths.py
+  Errors: 0, Warnings: 0, Conventions: 8, Refactors: 0
+76/100 (B) - ./medium/test_unique_paths_ii.py
+  Errors: 0, Warnings: 0, Conventions: 12, Refactors: 0
+38/100 (D) - ./medium/test_word_break.py
+  Errors: 0, Warnings: 2, Conventions: 26, Refactors: 0
+72/100 (B) - ./medium/test_word_search.py
+  Errors: 0, Warnings: 0, Conventions: 14, Refactors: 0
+80/100 (A) - ./medium/test_zigzag_conversion.py
+  Errors: 0, Warnings: 2, Conventions: 5, Refactors: 0
+
+
+Average Score: 72.94/100 (Grade: B)
+Total Issues: 1205

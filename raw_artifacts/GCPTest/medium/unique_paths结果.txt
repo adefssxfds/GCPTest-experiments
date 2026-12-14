@@ -1,0 +1,39 @@
+Name              Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------
+unique_paths.py      11      0      8      0   100%
+-------------------------------------------------------------
+TOTAL                11      0      8      0   100%
+Function Coverage Report:
+========================================
+Function: Solution.uniquePaths (lines 3-15) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_6adc5ca4
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+test_unique_paths.py::test_uniquePaths_m3n7 PASSED                       [ 16%]
+test_unique_paths.py::test_uniquePaths_m3n2 PASSED                       [ 33%]
+test_unique_paths.py::test_uniquePaths_m1n1 PASSED                       [ 50%]
+test_unique_paths.py::test_uniquePaths_m100n100 FAILED                   [ 66%]
+test_unique_paths.py::test_uniquePaths_m1n100 PASSED                     [ 83%]
+test_unique_paths.py::test_uniquePaths_m100n1 PASSED                     [100%]
+
+================================== FAILURES ===================================
+__________________________ test_uniquePaths_m100n100 __________________________
+
+    def test_uniquePaths_m100n100():
+        """Test case for m=100, n=100 to test the upper limit."""
+        solution = Solution()
+>       assert solution.uniquePaths(100, 100) == 28237530
+E       assert 227508830794229349...4168260154104734000 == 28237530
+E        +  where 227508830794229349...4168260154104734000 = uniquePaths(100, 100)
+E        +    where uniquePaths = <unique_paths.Solution object at 0x000002186AB571D0>.uniquePaths
+
+test_unique_paths.py:22: AssertionError
+=========================== short test summary info ===========================
+FAILED test_unique_paths.py::test_uniquePaths_m100n100 - assert 2275088307942...
+========================= 1 failed, 5 passed in 0.21s =========================

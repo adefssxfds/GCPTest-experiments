@@ -1,0 +1,28 @@
+Name             Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------
+sort_colors.py      14      0      8      1    95%   13->6
+------------------------------------------------------------
+TOTAL               14      0      8      1    95%
+
+Function Coverage Report:
+========================================
+Function: Solution.sortColors (lines 3-15) - Covered
+
+Overall function coverage: 100.00%
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_6adc5ca4
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+test_sort_colors.py::test_sortColors_example1 PASSED                     [ 14%]
+test_sort_colors.py::test_sortColors_example2 PASSED                     [ 28%]
+test_sort_colors.py::test_sortColors_single_red PASSED                   [ 42%]
+test_sort_colors.py::test_sortColors_single_white PASSED                 [ 57%]
+test_sort_colors.py::test_sortColors_single_blue PASSED                  [ 71%]
+test_sort_colors.py::test_sortColors_mixed_colors PASSED                 [ 85%]
+test_sort_colors.py::test_sortColors_empty_list PASSED                   [100%]
+
+============================== 7 passed in 0.04s ==============================

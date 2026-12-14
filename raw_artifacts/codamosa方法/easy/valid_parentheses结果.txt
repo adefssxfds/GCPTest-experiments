@@ -1,0 +1,12 @@
+Coverage report: 99%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:46 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+easy\valid_parentheses.py	 	100%	33	0	0	 	96%	24	1	 	98%
+test_easy\test_valid_parentheses.py	 	100%	150	0	0	 	100%	0	0	 	100%
+Total	 	100%	183	0	0	 	96%	24	1	 	100%
+coverage.py v7.16.1, created at 2026-09-18 15:46 +0800

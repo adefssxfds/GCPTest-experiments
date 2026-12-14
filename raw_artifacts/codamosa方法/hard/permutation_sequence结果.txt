@@ -1,0 +1,12 @@
+Coverage report: 53%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:18 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\recover_binary_search_tree.py	 	47%	15	8	0	 	25%	8	2	 	39%
+test_hard\test_recover_binary_search_tree.py	 	100%	7	0	0	 	100%	0	0	 	100%
+Total	 	64%	22	8	0	 	25%	8	2	 	53%
+coverage.py v7.16.1, created at 2026-09-18 18:18 +0800

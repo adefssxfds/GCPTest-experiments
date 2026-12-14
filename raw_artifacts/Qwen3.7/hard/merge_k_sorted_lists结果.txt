@@ -1,0 +1,12 @@
+Coverage report: 98%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.2, created at 2026-07-16 16:08 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_merge_k_sorted_lists.py	 	99%	140	1	0	 	96%	46	2	 	98%
+Total	 	99%	140	1	0	 	96%	46	2	 	98%
+coverage.py v7.15.2, created at 2026-07-16 16:08 +0800
+

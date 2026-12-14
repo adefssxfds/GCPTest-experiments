@@ -1,0 +1,54 @@
+Name                                               Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------------------------------
+substring_with_concatenation.py                       27      0     18      0   100%
+----------------------------------------------------------------------------------------------
+TOTAL                                                 27      0     18      0   100%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.findSubstring (lines 2-37) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_example1 PASSED [ 14%]
+session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_example2 PASSED [ 28%]
+session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_example3 PASSED [ 42%]
+session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_empty_string PASSED [ 57%]
+session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_empty_words PASSED [ 71%]
+session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_empty_result PASSED [ 85%]
+session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_no_substring FAILED [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_findSubstring_no_substring ________________________
+
+    def test_findSubstring_no_substring():
+        s = "barfoothefoobarman"
+        words = ["foo", "bar", "the", "man"]
+        expected = []
+        solution = Solution()
+>       assert solution.findSubstring(s, words) == expected
+E       assert [6] == []
+E
+E         Left contains one more item: 6
+E
+E         Full diff:
+E         - []
+E         + [
+E         +     6,
+E         + ]
+
+session_e97d37f6/test_substring_with_concatenation.py:51: AssertionError
+=========================== short test summary info ============================
+FAILED session_e97d37f6/test_substring_with_concatenation.py::test_findSubstring_no_substring
+========================= 1 failed, 6 passed in 0.02s ==========================

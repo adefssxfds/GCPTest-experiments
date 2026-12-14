@@ -1,0 +1,11 @@
+Coverage report: 99%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.14.1, created at 2026-07-12 17:10 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_sort_colors.py	 	100%	268	0	0	 	95%	56	3	 	99%
+Total	 	100%	268	0	0	 	95%	56	3	 	99%
+coverage.py v7.14.1, created at 2026-07-12 17:10 +0800

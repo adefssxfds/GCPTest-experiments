@@ -1,0 +1,12 @@
+Coverage report: 100%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 16:08 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\spiral_matrix.py	 	100%	21	0	0	 	100%	6	0	 	100%
+test_medium\test_spiral_matrix.py	 	100%	22	0	0	 	100%	0	0	 	100%
+Total	 	100%	43	0	0	 	100%	6	0	 	100%
+coverage.py v7.16.1, created at 2026-09-18 16:08 +0800

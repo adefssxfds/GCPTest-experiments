@@ -1,0 +1,36 @@
+Name                                    Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------
+maximal_rectangle.py                       35      2     20      2    93%   19, 43
+-----------------------------------------------------------------------------------
+TOTAL                                      35      2     20      2    93%
+
+
+
+Function Coverage Report:
+========================================
+Function: Solution.largestRectangleArea (lines 3-29) - Covered
+Function: Solution.maximalRectangle (lines 31-46) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 10 items
+
+session_7edd6518/test_maximal_rectangle.py::test_largestRectangleArea_empty PASSED [ 10%]
+session_7edd6518/test_maximal_rectangle.py::test_largestRectangleArea_single_height PASSED [ 20%]
+session_7edd6518/test_maximal_rectangle.py::test_largestRectangleArea_two_heights PASSED [ 30%]
+session_7edd6518/test_maximal_rectangle.py::test_largestRectangleArea_two_heights_with_space PASSED [ 40%]
+session_7edd6518/test_maximal_rectangle.py::test_maximalRectangle_empty_matrix PASSED [ 50%]
+session_7edd6518/test_maximal_rectangle.py::test_maximalRectangle_single_row PASSED [ 60%]
+session_7edd6518/test_maximal_rectangle.py::test_maximalRectangle_single_column PASSED [ 70%]
+session_7edd6518/test_maximal_rectangle.py::test_maximalRectangle_two_rows_two_cols PASSED [ 80%]
+session_7edd6518/test_maximal_rectangle.py::test_maximalRectangle_full_matrix PASSED [ 90%]
+session_7edd6518/test_maximal_rectangle.py::test_maximalRectangle_largest_rectangle PASSED [100%]
+
+============================== 10 passed in 0.06s ==============================

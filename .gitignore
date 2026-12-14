@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+local_config.py
+generated_figures/
+.pytest_cache/

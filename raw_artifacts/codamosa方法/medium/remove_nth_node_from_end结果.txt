@@ -1,0 +1,12 @@
+Coverage report: 44%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 16:00 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\remove_nth_node_from_end.py	 	25%	16	12	0	 	12%	8	1	 	21%
+test_medium\test_remove_nth_node_from_end.py	 	100%	10	0	0	 	100%	0	0	 	100%
+Total	 	54%	26	12	0	 	13%	8	1	 	44%
+coverage.py v7.16.1, created at 2026-09-18 16:00 +0800

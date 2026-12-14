@@ -1,0 +1,31 @@
+Name                                  Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------
+skyline_problem.py                       42      5     18      1    83%   13-18
+---------------------------------------------------------------------------------
+TOTAL                                    42      5     18      1    83%
+
+
+
+Function Coverage Report:
+========================================
+Function: f.__init__ (lines 4-7) - Covered
+Function: f.__lt__ (lines 9-18) - Covered
+Function: Solution.getSkyline (lines 21-55) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 4 items
+
+session_d99b94ad/test_skyline_problem.py::test_getSkyline_empty_buildings PASSED [ 25%]
+session_d99b94ad/test_skyline_problem.py::test_getSkyline_single_building PASSED [ 50%]
+session_d99b94ad/test_skyline_problem.py::test_getSkyline_multiple_buildings PASSED [ 75%]
+session_d99b94ad/test_skyline_problem.py::test_basic PASSED              [100%]
+
+============================== 4 passed in 0.02s ===============================

@@ -1,0 +1,12 @@
+Coverage report: 86%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:05 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\jump_game_ii.py	 	93%	15	1	0	 	60%	10	4	 	80%
+test_hard\test_jump_game_ii.py	 	100%	11	0	0	 	100%	0	0	 	100%
+Total	 	96%	26	1	0	 	60%	10	4	 	86%
+coverage.py v7.16.1, created at 2026-09-18 18:05 +0800

@@ -1,0 +1,35 @@
+Name                                  Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------
+climbing_stairs.py                       49      1     20      1    97%   57
+---------------------------------------------------------------------------------
+TOTAL                                    49      1     20      1    97%
+
+
+
+Function Coverage Report:
+========================================
+Function: climb_stairs (lines 4-14) - Covered
+Function: climb_stairs_dp_array (lines 17-27) - Covered
+Function: climb_stairs_memoization (lines 30-41) - Covered
+Function: helper (lines 33-39) - Covered
+Function: climb_stairs_matrix_exponentiation (lines 44-72) - Covered
+Function: matrix_multiply (lines 48-53) - Covered
+Function: matrix_power (lines 55-68) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 4 items
+
+session_3a8888ab/test_climbing_stairs.py::test_climb_stairs PASSED       [ 25%]
+session_3a8888ab/test_climbing_stairs.py::test_climb_stairs_dp_array PASSED [ 50%]
+session_3a8888ab/test_climbing_stairs.py::test_climb_stairs_memoization PASSED [ 75%]
+session_3a8888ab/test_climbing_stairs.py::test_climb_stairs_matrix_exponentiation PASSED [100%]
+
+============================== 4 passed in 0.02s ===============================

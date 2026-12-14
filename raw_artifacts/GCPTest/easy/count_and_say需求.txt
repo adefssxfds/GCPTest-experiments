@@ -1,0 +1,23 @@
+The count-and-say sequence is a sequence of digit strings defined by the recursive formula:
+- countAndSay(1) = "1"
+- countAndSay(n) is the run-length encoding of countAndSay(n - 1).
+
+Run-length encoding (RLE) is a string compression method that works by replacing 
+consecutive identical characters (repeated more than once) with the concatenation 
+of the character and the number of times it is repeated.
+
+Example 1:
+    Input: n = 4
+    Output: "1211"
+    Explanation:
+    countAndSay(1) = "1"
+    countAndSay(2) = "11" (RLE of "1" is "one 1" or "11")
+    countAndSay(3) = "21" (RLE of "11" is "two 1s" or "21")
+    countAndSay(4) = "1211" (RLE of "21" is "one 2, then one 1" or "1211")
+
+Example 2:
+    Input: n = 1
+    Output: "1"
+
+Constraints:
+    - 1 <= n <= 30

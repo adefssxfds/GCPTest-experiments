@@ -1,0 +1,11 @@
+Coverage report: 97%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.14.1, created at 2026-07-12 18:37 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_zigzag_conversion.py	 	98%	141	3	0	 	94%	34	2	 	97%
+Total	 	98%	141	3	0	 	94%	34	2	 	97%
+coverage.py v7.14.1, created at 2026-07-12 18:37 +0800

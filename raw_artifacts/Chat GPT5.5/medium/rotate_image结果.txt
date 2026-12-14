@@ -1,0 +1,11 @@
+Coverage report: 100%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-14 16:44 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_rotate_image.py	 	100%	28	0	0	 	100%	6	0	 	100%
+Total	 	100%	28	0	0	 	100%	6	0	 	100%
+coverage.py v7.15.0, created at 2026-07-14 16:44 +0800

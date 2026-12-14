@@ -1,0 +1,11 @@
+Coverage report: 94%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-12 17:22 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_trapping_rain_water.py	 	97%	34	1	0	 	86%	14	2	 	94%
+Total	 	97%	34	1	0	 	86%	14	2	 	94%
+coverage.py v7.15.0, created at 2026-07-12 17:22 +0800

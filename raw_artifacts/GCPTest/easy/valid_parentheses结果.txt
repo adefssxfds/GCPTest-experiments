@@ -1,0 +1,30 @@
+Name                                    Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------
+valid_parentheses.py                       33      1     24      1    96%   49
+-----------------------------------------------------------------------------------
+TOTAL                                      33      1     24      1    96%
+
+
+
+Function Coverage Report:
+========================================
+Function: is_valid (lines 2-20) - Covered
+Function: is_valid_optimized (lines 23-37) - Covered
+Function: is_valid_counter (lines 40-51) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 3 items
+
+session_690c146f/test_valid_parentheses.py::test_is_valid PASSED         [ 33%]
+session_690c146f/test_valid_parentheses.py::test_is_valid_optimized PASSED [ 66%]
+session_690c146f/test_valid_parentheses.py::test_is_valid_counter PASSED [100%]
+
+============================== 3 passed in 0.03s ===============================

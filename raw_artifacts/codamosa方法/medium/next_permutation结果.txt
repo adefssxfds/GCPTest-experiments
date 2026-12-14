@@ -1,0 +1,12 @@
+Coverage report: 84%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 15:59 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\next_permutation.py	 	75%	16	4	0	 	62%	8	1	 	71%
+test_medium\test_next_permutation.py	 	100%	19	0	0	 	100%	0	0	 	100%
+Total	 	89%	35	4	0	 	63%	8	1	 	84%
+coverage.py v7.16.1, created at 2026-09-18 15:59 +0800

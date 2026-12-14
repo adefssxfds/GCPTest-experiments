@@ -1,0 +1,30 @@
+Name                  Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------
+pascals_triangle.py      37      0     20      0   100%
+-----------------------------------------------------------------
+TOTAL                    37      0     20      0   100%
+Function Coverage Report:
+========================================
+Function: generate (lines 2-17) - Covered
+Function: generate_optimized (lines 20-37) - Covered
+Function: generate_mathematical (lines 40-55) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_a6751897
+plugins: cov-7.0.0
+collecting ... collected 9 items
+
+test_pascals_triangle.py::test_generate_5_rows PASSED                    [ 11%]
+test_pascals_triangle.py::test_generate_1_row PASSED                     [ 22%]
+test_pascals_triangle.py::test_generate_0_rows PASSED                    [ 33%]
+test_pascals_triangle.py::test_generate_optimized_5_rows PASSED          [ 44%]
+test_pascals_triangle.py::test_generate_optimized_1_row PASSED           [ 55%]
+test_pascals_triangle.py::test_generate_optimized_0_rows PASSED          [ 66%]
+test_pascals_triangle.py::test_generate_mathematical_5_rows PASSED       [ 77%]
+test_pascals_triangle.py::test_generate_mathematical_1_row PASSED        [ 88%]
+test_pascals_triangle.py::test_generate_mathematical_0_rows PASSED       [100%]
+
+============================== 9 passed in 0.04s ==============================

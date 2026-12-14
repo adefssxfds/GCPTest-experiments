@@ -1,0 +1,26 @@
+Name               Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------
+spiral_matrix.py      21      0      6      0   100%
+--------------------------------------------------------------
+TOTAL                 21      0      6      0   100%
+
+Function Coverage Report:
+========================================
+Function: Solution.spiralOrder (lines 2-25) - Covered
+
+Overall function coverage: 100.00%
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_6adc5ca4
+plugins: cov-7.0.0
+collecting ... collected 5 items
+
+test_spiral_matrix.py::test_spiralOrder_example1 PASSED                  [ 20%]
+test_spiral_matrix.py::test_spiralOrder_example2 PASSED                  [ 40%]
+test_spiral_matrix.py::test_spiralOrder_empty_matrix PASSED              [ 60%]
+test_spiral_matrix.py::test_spiralOrder_single_row PASSED                [ 80%]
+test_spiral_matrix.py::test_spiralOrder_single_column PASSED             [100%]
+
+============================== 5 passed in 0.04s ==============================

@@ -1,0 +1,28 @@
+Name              Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------
+permutations.py      11      0      8      0   100%
+-------------------------------------------------------------
+TOTAL                11      0      8      0   100%
+
+Function Coverage Report:
+========================================
+Function: Solution.permute (lines 3-15) - Covered
+
+Overall function coverage: 100.00%
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_6adc5ca4
+plugins: cov-7.0.0
+collecting ... collected 7 items
+
+test_permutations.py::test_permute_example1 PASSED                       [ 14%]
+test_permutations.py::test_permute_example2 PASSED                       [ 28%]
+test_permutations.py::test_permute_example3 PASSED                       [ 42%]
+test_permutations.py::test_permute_empty PASSED                          [ 57%]
+test_permutations.py::test_permute_single_element PASSED                 [ 71%]
+test_permutations.py::test_permute_negative PASSED                       [ 85%]
+test_permutations.py::test_permute_large_numbers PASSED                  [100%]
+
+============================== 7 passed in 0.04s ==============================

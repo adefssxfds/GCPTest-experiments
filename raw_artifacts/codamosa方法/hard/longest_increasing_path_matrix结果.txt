@@ -1,0 +1,12 @@
+Coverage report: 38%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 18:07 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+hard\longest_increasing_path_matrix.py	 	37%	19	12	0	 	10%	10	1	 	28%
+test_hard\test_longest_increasing_path_matrix.py	 	100%	5	0	0	 	100%	0	0	 	100%
+Total	 	50%	24	12	0	 	10%	10	1	 	38%
+coverage.py v7.16.1, created at 2026-09-18 18:07 +0800

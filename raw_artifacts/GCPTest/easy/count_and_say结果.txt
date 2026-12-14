@@ -1,0 +1,32 @@
+Name                                Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------------
+count_and_say.py                       34      0     18      1    98%   20->23
+-------------------------------------------------------------------------------
+TOTAL                                  34      0     18      1    98%
+
+
+
+Function Coverage Report:
+========================================
+Function: count_and_say (lines 1-25) - Covered
+Function: count_and_say_cleaner (lines 28-51) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+session_df73c0c9/test_count_and_say.py::test_count_and_say_n_1 PASSED    [ 16%]
+session_df73c0c9/test_count_and_say.py::test_count_and_say_n_4 PASSED    [ 33%]
+session_df73c0c9/test_count_and_say.py::test_count_and_say_n_5 PASSED    [ 50%]
+session_df73c0c9/test_count_and_say.py::test_count_and_say_cleaner_n_1 PASSED [ 66%]
+session_df73c0c9/test_count_and_say.py::test_count_and_say_cleaner_n_4 PASSED [ 83%]
+session_df73c0c9/test_count_and_say.py::test_count_and_say_cleaner_n_5 PASSED [100%]
+
+============================== 6 passed in 0.02s ===============================

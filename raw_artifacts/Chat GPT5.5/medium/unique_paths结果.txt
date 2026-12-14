@@ -1,0 +1,11 @@
+Coverage report: 85%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-14 16:57 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_medium\test_unique_paths.py	 	83%	29	5	0	 	92%	12	1	 	85%
+Total	 	83%	29	5	0	 	92%	12	1	 	85%
+coverage.py v7.15.0, created at 2026-07-14 16:57 +0800

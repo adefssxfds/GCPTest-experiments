@@ -1,0 +1,25 @@
+Name                   Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------
+zigzag_conversion.py      48      2     32      2    95%   49, 53
+------------------------------------------------------------------
+TOTAL                     48      2     32      2    95%
+Function Coverage Report:
+========================================
+Function: convert (lines 5-26) - Covered
+Function: convert_mathematical (lines 29-44) - Covered
+Function: convert_optimized (lines 47-68) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_adc13a0d
+plugins: cov-7.0.0
+collecting ... collected 4 items
+
+test_zigzag_conversion.py::test_convert PASSED                           [ 25%]
+test_zigzag_conversion.py::test_convert_mathematical PASSED              [ 50%]
+test_zigzag_conversion.py::test_convert_optimized PASSED                 [ 75%]
+test_zigzag_conversion.py::test_basic PASSED                             [100%]
+
+============================== 4 passed in 0.04s ==============================

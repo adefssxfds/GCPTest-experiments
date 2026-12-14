@@ -1,0 +1,12 @@
+Coverage report: 99%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.14.1, created at 2026-07-14 17:12 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_hard\test_sliding_window_maximum.py	 	100%	240	0	0	 	96%	28	1	 	99%
+Total	 	100%	240	0	0	 	96%	28	1	 	100%
+coverage.py v7.14.1, created at 2026-07-14 17:12 +0800
+

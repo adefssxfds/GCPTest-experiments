@@ -1,0 +1,26 @@
+Name                  Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------
+valid_palindrome.py      27      0     16      0   100%
+-----------------------------------------------------------------
+TOTAL                    27      0     16      0   100%
+Function Coverage Report:
+========================================
+Function: is_palindrome (lines 1-20) - Covered
+Function: is_palindrome_preprocessing (lines 23-25) - Covered
+Function: is_palindrome_recursive (lines 28-41) - Covered
+Function: helper (lines 29-39) - Covered
+
+Overall function coverage: 100.00%
+============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\app\uploads\session_a6751897
+plugins: cov-7.0.0
+collecting ... collected 4 items
+
+test_valid_palindrome.py::test_is_palindrome PASSED                      [ 25%]
+test_valid_palindrome.py::test_is_palindrome_preprocessing PASSED        [ 50%]
+test_valid_palindrome.py::test_is_palindrome_recursive PASSED            [ 75%]
+test_valid_palindrome.py::test_helper PASSED                             [100%]
+
+============================== 4 passed in 0.06s ==============================

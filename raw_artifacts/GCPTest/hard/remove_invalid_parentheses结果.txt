@@ -1,0 +1,31 @@
+Name                                             Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------------------
+remove_invalid_parentheses.py                       33      0     22      0   100%
+--------------------------------------------------------------------------------------------
+TOTAL                                               33      0     22      0   100%
+
+
+Function Coverage Report:
+========================================
+Function: Solution.removeInvalidParentheses (lines 2-38) - Covered
+Function: Solution.isValid (lines 6-15) - Covered
+
+Overall function coverage: 100.00%
+
+
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /app/uploads
+plugins: cov-7.0.0
+collecting ... collected 6 items
+
+session_9856e395/test_remove_invalid_parentheses.py::test_removeInvalidParentheses_example1 PASSED [ 16%]
+session_9856e395/test_remove_invalid_parentheses.py::test_removeInvalidParentheses_example2 PASSED [ 33%]
+session_9856e395/test_remove_invalid_parentheses.py::test_removeInvalidParentheses_example3 PASSED [ 50%]
+session_9856e395/test_remove_invalid_parentheses.py::test_removeInvalidParentheses_empty PASSED [ 66%]
+session_9856e395/test_remove_invalid_parentheses.py::test_removeInvalidParentheses_valid PASSED [ 83%]
+session_9856e395/test_remove_invalid_parentheses.py::test_removeInvalidParentheses_all_invalid PASSED [100%]
+
+============================== 6 passed in 0.02s ===============================

@@ -1,0 +1,11 @@
+Coverage report: 95%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.15.0, created at 2026-07-11 11:28 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+test_easy\test_minimum_depth_binary_tree.py	 	98%	83	2	0	 	92%	48	4	 	95%
+Total	 	98%	83	2	0	 	92%	48	4	 	95%
+coverage.py v7.15.0, created at 2026-07-11 11:28 +0800

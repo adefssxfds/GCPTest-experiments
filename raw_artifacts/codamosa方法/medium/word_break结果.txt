@@ -1,0 +1,12 @@
+Coverage report: 98%Show/hide keyboard shortcuts
+filter...
+ hide covered
+Files Functions Classes
+coverage.py v7.16.1, created at 2026-09-18 16:14 +0800
+
+ 	 	Statements	 	Branches	 	Total
+File	 	coverage	statements	missing	excluded	 	coverage	branches	partial	 	coverage
+medium\word_break.py	 	97%	39	1	0	 	95%	22	1	 	97%
+test_medium\test_word_break.py	 	100%	37	0	0	 	100%	0	0	 	100%
+Total	 	99%	76	1	0	 	95%	22	1	 	98%
+coverage.py v7.16.1, created at 2026-09-18 16:14 +0800
